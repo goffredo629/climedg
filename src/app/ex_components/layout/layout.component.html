@@ -1,0 +1,106 @@
+<mat-grid-list [cols]="cols" rowHeight="800px">
+  <mat-grid-tile>                   <!--  Osservazioni  -->
+    <mat-card class="dashboard-card">
+      <mat-card-header>
+        <mat-card-title><h4>{{ grandezza | translate }} - {{ sottotitoloObs | translate }}</h4></mat-card-title>
+        <mat-card-subtitle>{{ scenarioObs | translate }} - {{'MAPPE.Temporal scale' | translate}} {{curStag | translate}}</mat-card-subtitle>
+      </mat-card-header>
+      <obs-info [ArchiviObs]= 'ArchiviObs' 
+                [indArchivio]= 'indArchivioObs' 
+                [PeriodiObs]= 'PeriodiObs' 
+                [indPeri] = 'indPeriObs'
+                [Stagioni]= 'Stagioni' 
+                [indStagione] = 'indStagione'
+                (selezArchivio)="onSelezArchvioObs($event)"
+                (selezPeriodo)="onSelezPeriodo($event)"
+                (selezStagione)="onSelezStagione($event)">
+      </obs-info>
+        
+      <!-- <mat-card-actions>
+        <button mat-raised-button>Opt 1</button>
+        <button mat-raised-button>Opt 2</button>
+      </mat-card-actions> -->
+
+      <map-ref [map]="mapobs" class="map"></map-ref>
+
+      <mat-card-content class="dashboard-card-content">
+        <p>{{ longText }}</p>
+      </mat-card-content>
+      <mat-divider></mat-divider>
+      <mat-card-footer>
+        <mat-card-title>Actions Buttons</mat-card-title>
+        <mat-card-subtitle>Start</mat-card-subtitle>
+      </mat-card-footer>
+    </mat-card>
+  </mat-grid-tile>
+
+
+  <mat-grid-tile>                  <!--  Modelli climatici Periodo ref-->
+    <mat-card class="dashboard-card">
+      <mat-card-header>
+        <mat-card-title><h4>{{ grandezza | translate }} - {{ sottotitoloMods | translate }}</h4></mat-card-title>
+        <mat-card-subtitle>{{ scenarioMods | translate }} - {{'MAPPE.Temporal scale' | translate}} {{curStag | translate}}</mat-card-subtitle>
+      </mat-card-header>
+      <mods-info [ArchiviMods]= 'ArchiviMods'
+                 [indArchivio] = 'indArchivioMods' 
+                 [ScenEmis] = 'ScenEmis'
+                 [indScenEmis] = 'indScenEmis'
+                 [TipoReps] = 'TipoRepsMods'
+                 [indTipoReps] = 'indTipoRepsMods'
+                 [stagione] = 'curStag'
+                 [refPeriodo] = 'curPeriObs'
+                 (selezArchivio)="onSelezArchvioMod($event)"
+                 (selezScenario)="onSelezScenEmis($event)"
+                 (selezTipoReps)="onSelezTipoRepsMods($event)">
+      </mods-info>
+
+      <mat-card-content class="dashboard-card-content">
+        <map-ref [map]="mapmod" class="map"></map-ref>
+        <p>{{ longText }}</p>
+      </mat-card-content>
+    </mat-card>
+  </mat-grid-tile>
+
+
+  <mat-grid-tile>                  <!--  Modelli climatici Futuro-->
+    <mat-card class="dashboard-card">
+      <mat-card-header>
+        <mat-card-title><h4>{{ grandezza | translate }} - {{ sottotitoloModFut | translate }}</h4></mat-card-title>
+        <mat-card-subtitle>{{ scenarioModFut | translate }} - {{'Scenario' | translate}} {{curScenEmis}} - {{'MAPPE.Temporal scale' | translate}} {{curStag | translate}}</mat-card-subtitle>
+      </mat-card-header>
+      <mod-fut-info [PeriodiFut] = 'PeriodiFut'
+                    [indPeriodoFut] = 'indPeriFut'
+                    [TipoReps] = 'TipoRepsModFut'
+                    [indTipoReps] = 'indTipoRepsModFut'
+                    [archivioMods] = 'curArchivioMods'
+                    [scenEmis] = 'curScenEmis'
+                    (selezPeriodo)="onSelezPeriodoFut($event)"
+                    (selezTipoReps)="onSelezTipoRepsModFut($event)">
+      </mod-fut-info>
+      <p></p>
+      <mat-card-content class="dashboard-card-content">
+        <map-ref [map]="mapfut" class="map"></map-ref>
+        <p>{{ longText }}</p>
+      </mat-card-content>
+    </mat-card>
+  </mat-grid-tile>
+
+  <!-- <mat-grid-tile>
+    <mat-card class="dashboard-card">
+      <mat-card-header>
+        <mat-card-title>
+          <button mat-icon-button class="more-button" [matMenuTriggerFor]="menu" aria-label="Toggle menu">
+            <mat-icon>more_vert</mat-icon>
+          </button>
+          <mat-menu #menu="matMenu" xPosition="before">
+            <button mat-menu-item>Expand</button>
+            <button mat-menu-item>Remove</button>
+          </mat-menu>
+        </mat-card-title>
+      </mat-card-header>
+      <mat-card-content class="dashboard-card-content">
+        <map-ref [map]="map3" class="map"></map-ref>
+      </mat-card-content>
+    </mat-card>
+  </mat-grid-tile> -->
+</mat-grid-list>

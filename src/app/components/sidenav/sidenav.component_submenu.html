@@ -1,0 +1,76 @@
+<mat-drawer-container class="example-container" hasBackdrop="true">
+  <mat-drawer #drawer mode="side">
+    <mat-toolbar>Menu</mat-toolbar>
+    <mat-nav-list>
+      <a mat-list-item routerLink="/generale">Generale</a>
+
+      <a mat-list-item [matMenuTriggerFor]="varMeteo">Variabili Meteo</a>
+      <mat-menu #varMeteo="matMenu">
+        <button mat-menu-item routerLink="/var_meteo">Overview</button>
+        <button mat-menu-item routerLink="/tas">Tas</button>
+        <button mat-menu-item routerLink="/tas_adj">TasAdj</button>
+        <button mat-menu-item routerLink="/tasmin">Tasmin</button>
+        <button mat-menu-item routerLink="/tasmin_adj">TasminAdj</button>
+        <button mat-menu-item routerLink="/tasmax">Tasmax</button>
+        <button mat-menu-item routerLink="/tasmax_adj">TasmaxAdj</button>
+        <button mat-menu-item routerLink="/precipitazione">Precipitazione</button>
+        <button mat-menu-item routerLink="/wind">Vento</button>
+        <button mat-menu-item routerLink="/windmax">Vento massimo</button>
+        <!-- <button mat-menu-item [matMenuTriggerFor]="indici_etccdi">INDICI ETCCDI</button> -->
+      </mat-menu>
+
+      <mat-menu #indici_etccdi="matMenu" xPosition="after">
+        <button mat-menu-item routerLink="/indici_etccdi">Overview</button>
+        <button mat-menu-item routerLink="/su">SU</button>
+        <button mat-menu-item routerLink="/tr">TR</button>
+        <button mat-menu-item routerLink="/fd">FD</button>
+        <button mat-menu-item routerLink="/cdd">CDD</button>
+        <button mat-menu-item routerLink="/cfd">CFD</button>
+        <button mat-menu-item routerLink="/csu">CSU</button>
+        <button mat-menu-item routerLink="/hwdi">Heat Wave Duration Index</button>
+        <button mat-menu-item routerLink="/hwfi">Heat Wave Frequency Index</button>
+        <button mat-menu-item routerLink="/r99p">R99P</button>
+        <button mat-menu-item routerLink="/r99ptot">R99PTOT</button>
+      </mat-menu>
+
+      <mat-menu #indici_energetici="matMenu">
+        <button mat-menu-item routerLink="/indici_energetici">Overview</button>
+        <button mat-menu-item routerLink="/drought">drought</button>
+        <button mat-menu-item routerLink="/storm">storm</button>
+      </mat-menu>
+
+      <a mat-list-item [matMenuTriggerFor]="indici_etccdi">Estremi Climatici</a>
+      <a mat-list-item [matMenuTriggerFor]="indici_energetici">Indici Energetici</a>
+
+    </mat-nav-list>
+  </mat-drawer>
+  <mat-drawer-content>
+
+    <!-- <button mat-raised-button (click)="drawer.toggle()">Toggle drawer</button> -->
+    <!-- <mat-toolbar color="primary"  style="min-height: 30px !important; height: 30px !important;"> toolbar + sottile-->
+    <mat-toolbar color="primary">
+      <button type="button" aria-label="Toggle sidenav" mat-icon-button (click)="drawer.toggle()">
+        <!-- x menu fisso  togliere *ngIf="isHandset$ | async"-->
+        <mat-icon aria-label="Side nav toggle icon">menu</mat-icon>
+      </button>
+      <span class="titolo">CLIMED - CLImate analysis over MEDiterranean Region with focus over Italy</span>
+      <span class="example-spacer"></span>
+      <div style="float: right;">
+        <mat-form-field appearance="fill">
+          <mat-label>{{ 'choose_language' | translate }}</mat-label>
+          <mat-select (selectionChange)="selectLanguage($event)">
+            <!-- <mat-option>None</mat-option> -->
+            <mat-option value="it-IT"> {{ 'language.italian' | translate }} </mat-option>
+            <mat-option value="en-US"> {{ 'language.english' | translate }} </mat-option>
+            <!-- <mat-option value="fr-FR"> {{ 'language.french' | translate }} </mat-option>
+            <mat-option value="de-DE"> {{ 'language.german' | translate }} </mat-option> -->
+          </mat-select>
+        </mat-form-field>
+      </div>
+    </mat-toolbar>
+
+    <!-- Add Content Here -->
+    <router-outlet></router-outlet>
+
+  </mat-drawer-content>
+</mat-drawer-container>

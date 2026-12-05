@@ -1,0 +1,67 @@
+<mat-expansion-panel [expanded]="true">
+  <!-- <mat-expansion-panel [expanded]="step === 0" (opened)="setStep(0)" hideToggle> -->
+
+  <!-- <mat-expansion-panel-header>
+      <mat-panel-description> {{'MAPPE.Database' | translate}} {{curArchRianalisi}} - 
+        {{'MAPPE.PeriodRef' | translate}} {{curPeriRianalisi}}
+      </mat-panel-description>
+    </mat-expansion-panel-header> -->
+
+  <br>
+  <select-general [arOpzioni]='Stagioni' [iniOpt]='indStagione' lblTitolo='MAPPE.Temporal scale' [traduci]="true"
+    [disabilitato]='disabilitaStagioni' (selezionato)="onSelezStagioneNew($event)">
+  </select-general>
+
+  <br><br>
+  <!-- SALVA <mat-panel-description> {{'MAPPE.Database' | translate}} {{curArchRianalisi}} - 
+      {{'MAPPE.PeriodRef' | translate}} {{curPeriRianalisi}}
+    </mat-panel-description>  -->
+
+  <mat-panel-description>
+    <strong>{{'AnalisiPassato' | translate}}</strong><br><br>
+    {{'Select' | translate}}: <!-- {{'MAPPE.PeriodRef' | translate}} -->
+  </mat-panel-description>
+
+  <select-general [arOpzioni]='PeriodiPassato' [iniOpt]='indPeri' lblTitolo='MAPPE.PeriodRef'
+    [disabilitato]='disabilitaPeriodiPassato' (selezionato)="onSelezPeriodo($event)">
+  </select-general>
+
+
+  <br><br>
+  <!-- SALVA <mat-panel-description> {{'MAPPE.Database' | translate}} {{ArchivioMods}} -
+    {{'MAPPE.PeriodRef' | translate}} {{PeriodoRefModelli}}
+  </mat-panel-description> -->
+  <mat-panel-description>
+    <strong>{{'AnalisiFuturo' | translate}}</strong><br><br>
+    {{'MAPPE.PeriodRef' | translate}} {{PeriodoRefModelli}} <br><br>
+    {{'Select' | translate}}: <!-- {{'MAPPE.PeriodFut' | translate}} -->
+  </mat-panel-description>
+
+
+
+  <!-- <div *ngIf="showScenario; then thenBlock else elseBlock"></div>
+    <ng-template #thenBlock>
+      <select-general [arOpzioni]='ScenEmis' [iniOpt]='indScenEmis' lblTitolo='Scenario'
+                      (selezionato)="onSelezScenario($event)">
+      </select-general>
+    </ng-template>
+    <ng-template #elseBlock>
+      <p>Scenario historical</p>
+    </ng-template> -->
+  <select-general [arOpzioni]='ScenEmis' [iniOpt]='indScenEmis' lblTitolo='Scenario'
+    (selezionato)="onSelezScenario($event)">
+  </select-general>
+
+  <select-general [arOpzioni]='PeriodiFut' [iniOpt]='indPeriodoFut' lblTitolo='MAPPE.PeriodFut'
+    (selezionato)="onSelezPeriodoFut($event)">
+  </select-general>
+
+  <select-general [arOpzioni]='TipoRepsFut' [iniOpt]='indTipoRepsFut' lblTitolo='Proiezione_Anomalia' [traduci]="true"
+    [disabilitato]='disabilitaTipoRepsFut' (selezionato)="onSelezTipoRepsFut($event)">
+  </select-general>
+
+
+  <!-- <mat-action-row>
+      <button mat-button color="primary" (click)="nextStep()">{{"Close" | translate}}</button>
+    </mat-action-row> -->
+</mat-expansion-panel>

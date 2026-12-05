@@ -1,0 +1,56 @@
+<mat-tab-group mat-stretch-tabs="false" mat-align-tabs="start">
+  <mat-tab label="Indici RSE">
+    <ng-template mat-tab-label>
+      <label matTooltip="Overview"><strong>old {{'TOPMENU.Indici RSE' | translate}}</strong></label>
+    </ng-template>
+    <intro-ind-energetici></intro-ind-energetici>
+  </mat-tab>
+  <mat-tab label="DRO">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Drought' | translate}}"><strong>DRO-nc</strong></label>
+    </ng-template>
+    <gl-drought-nc></gl-drought-nc>
+  </mat-tab>
+  <mat-tab label="STO">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Storm' | translate}}"><strong>STO-nc</strong></label>
+    </ng-template>
+    <gl-storm-nc></gl-storm-nc>
+  </mat-tab>
+  <mat-tab label="DRO">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Drought' | translate}}"><strong>DRO</strong></label>
+    </ng-template>
+    <gl-drought></gl-drought>
+  </mat-tab>
+  <mat-tab label="STO">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Storm' | translate}}"><strong>STO</strong></label>
+    </ng-template>
+    <gl-storm></gl-storm>
+  </mat-tab>
+  <mat-tab label="MUHZ">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.MUHZ' | translate}}"><strong>MUHZ</strong></label>
+    </ng-template>
+    <muhz></muhz>
+  </mat-tab>
+  <mat-tab label="WSL95">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.WSL95' | translate}}"><strong>WSL95</strong></label>
+    </ng-template>
+    <wsl95></wsl95>
+  </mat-tab>
+  <!-- <mat-tab label="FWI">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Forest Fire Weather Index' | translate}}"><strong>FWI</strong></label>
+    </ng-template>
+    <gl-fwi></gl-fwi>
+  </mat-tab> -->
+  <mat-tab label="FWI-NC">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Forest Fire Weather Index' | translate}}"><strong>FWI-NC</strong></label>
+    </ng-template>
+    <gl-fwi-nc></gl-fwi-nc>
+  </mat-tab>
+</mat-tab-group>

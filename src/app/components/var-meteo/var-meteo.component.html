@@ -1,0 +1,94 @@
+<mat-tab-group mat-stretch-tabs="false" mat-align-tabs="start">
+  <mat-tab label="Variabili Meteo">
+    <ng-template mat-tab-label>
+      <label matTooltip="Overview"><strong>{{'TOPMENU.Variabili Meteo' | translate}}</strong></label>
+    </ng-template>
+    <intro-var-meteo></intro-var-meteo>
+  </mat-tab>
+  <mat-tab label="T">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Mean temperature' | translate}}"><strong>T-nc</strong></label>
+    </ng-template>
+    <gl-tas-adj-nc></gl-tas-adj-nc>
+  </mat-tab>
+  <mat-tab label="Tn">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Minimum temperature' | translate}}"><strong>Tn-nc</strong></label>
+    </ng-template>
+    <gl-tasmin-adj-nc></gl-tasmin-adj-nc>
+  </mat-tab>
+  <mat-tab label="Tx">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Maximum temperature' | translate}}"><strong>Tx-nc</strong></label>
+    </ng-template>
+    <gl-tasmax-adj-nc></gl-tasmax-adj-nc>
+  </mat-tab>
+  <mat-tab label="R">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Total Precipitation' | translate}}"><strong>R-nc</strong></label>
+    </ng-template>
+    <gl-prec-nc></gl-prec-nc>
+  </mat-tab>
+  <mat-tab label="W">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Wind Intensity' | translate}}"><strong>W-nc</strong></label>
+    </ng-template>
+    <gl-wind-nc></gl-wind-nc>
+  </mat-tab>
+  <mat-tab label="Wx">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Windmax' | translate}}"><strong>Wx-nc</strong></label>
+    </ng-template>
+    <gl-windmax-nc></gl-windmax-nc>
+  </mat-tab>
+
+
+  <mat-tab label="T">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Mean temperature' | translate}}"><strong>T</strong></label>
+    </ng-template>
+    <gl-tas-adj></gl-tas-adj>
+  </mat-tab>
+  <mat-tab label="Tn">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Minimum temperature' | translate}}"><strong>Tn</strong></label>
+    </ng-template>
+    <gl-tasmin-adj></gl-tasmin-adj>
+  </mat-tab>
+  <mat-tab label="Tx">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Maximum temperature' | translate}}"><strong>Tx</strong></label>
+    </ng-template>
+    <gl-tasmax-adj></gl-tasmax-adj>
+  </mat-tab>
+  <mat-tab label="R">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Total Precipitation' | translate}}"><strong>R</strong></label>
+    </ng-template>
+    <gl-prec></gl-prec>
+  </mat-tab>
+  <mat-tab label="W">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Wind Intensity' | translate}}"><strong>W</strong></label>
+    </ng-template>
+    <gl-wind></gl-wind>
+  </mat-tab>
+  <mat-tab label="Wx">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Windmax' | translate}}"><strong>Wx</strong></label>
+    </ng-template>
+    <gl-windmax></gl-windmax>
+  </mat-tab>
+  <!-- <mat-tab label="Tas_layout">
+        <app-layout-tas></app-layout-tas>
+      </mat-tab> -->
+  <!-- <mat-tab label="TasMin_layout">
+        <app-layout-tmin></app-layout-tmin>
+      </mat-tab>
+      <mat-tab label="TasMax_layout">
+        <app-layout-tmax></app-layout-tmax>
+      </mat-tab>
+      <mat-tab label="Precipitazione_layout">
+        <app-layout-prec></app-layout-prec>
+      </mat-tab> -->
+</mat-tab-group>

@@ -1,0 +1,42 @@
+<!-- <h1 mat-dialog-title>hai cliccato su {{data.regione}}</h1> -->
+<!-- <div mat-dialog-content class="mat-typography"> -->
+<mat-dialog-actions  align="end">
+  <!-- <button mat-raised-button (click)="setRoll(14)" >setRoll14</button>
+  <button mat-raised-button (click)="setRoll(1)" >setRoll1</button> -->
+  <!-- <button mat-raised-button (click)="infodygraph()" >infodygraph</button> -->
+  <button mat-raised-button (click)="onNoClick()" >{{'Close' | translate}}</button>
+</mat-dialog-actions>
+
+<mat-dialog-content>
+  <!-- <div id='divIdGrafico' style="height:300px; width:900px;"> </div> -->
+  <!-- <div id='divIdGrafico' [ngStyle]="styleGrafico()"> </div> -->
+  <div id='divIdGrafico'> </div>
+
+  <p></p>
+  <!-- <mat-form-field>
+    <mat-label>{{'periodo di media'}}</mat-label>
+    <mat-select [(value)]="periodoRoll" (selectionChange)="selezionaPeriodoRoll()">
+      <mat-option [value]="option" *ngFor="let option of arOpzioni" >{{ option }}</mat-option>
+    </mat-select>
+  </mat-form-field> -->
+  <span>{{ msgClickSuEtichette | translate }}</span>
+</mat-dialog-content>
+
+<!-- legenda cliccabile -->
+<div class="legend"> 
+  <div class="series-container">
+    <div id="divIdLegendOnOff" *ngFor="let series of legendSeries" class="series">
+      <!-- <a> <span [ngStyle]="seriesStyle(series)" (click)="selectSeries(series)">{{series.label}}</span> </a> -->
+      <a (click)="selectSeries(series)">
+        <span [ngStyle]="seriesStyle(series)">{{series.label}}</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- pannello valori -->
+<mat-dialog-content>
+  <!-- <div id="divIdLegend" style="height:200px"></div> -->
+  <div id="divIdLegend" [ngStyle]="styleLegend()"></div>
+</mat-dialog-content>
+

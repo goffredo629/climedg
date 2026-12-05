@@ -1,0 +1,14 @@
+  <!-- <h4>Seleziona periodo di riferimento</h4> -->
+  <mat-form-field>
+    <mat-label>{{lblTitolo | translate}}</mat-label>
+    <mat-select [(value)]="selectedOpt" (selectionChange)="seleziona()">
+      <mat-option [value]="option.value" *ngFor="let option of arOpzioni">
+      <!-- <mat-option [value]="option.viewValue" *ngFor="let option of arOpzioni"> -->
+        <div *ngIf="traduci; else elseBlock">{{ option.viewValue | translate}}</div>
+        <ng-template #elseBlock>{{ option.viewValue }}</ng-template>
+      </mat-option>
+    </mat-select>
+  </mat-form-field>
+  <!-- <p>You selected: {{selectedOpt}}</p> -->
+  
+

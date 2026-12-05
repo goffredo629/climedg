@@ -1,0 +1,10 @@
+  <!-- <h4>Seleziona periodo di riferimento</h4> -->
+  <mat-form-field>
+    <mat-label>{{lblTitolo}}</mat-label>
+    <mat-select [(value)]="selectedPer" (selectionChange)="seleziona()">
+      <mat-option [value]="option.value" *ngFor="let option of arOpzioni" >{{ option.viewValue }}</mat-option>
+    </mat-select>
+  </mat-form-field>
+  <!-- <p>You selected: {{selectedPer}}</p> -->
+  
+

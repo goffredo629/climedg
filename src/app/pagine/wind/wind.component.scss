@@ -1,0 +1,79 @@
+mat-grid-tile {
+  background: whitesmoke;
+}
+
+.grid-container {
+  margin: 20px;
+}
+
+.dashboard-card {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  right: 5px;
+  bottom: 5px;
+}
+
+.more-button {
+  position: absolute;
+  top: 5px;
+  right: 10px;
+}
+
+.dashboard-card-content {
+  text-align: center;
+}
+
+.map {
+  width: 100%;
+  height: 100%;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  flex-basis: 20%;
+  order: 1;
+  font-size: 16px; 
+  font-weight: bold;
+  background: white;
+}
+.container > .header {
+  flex-basis: 20%;
+  order: 1; /* Assure this is the first element, at the top */
+}
+
+.container > .footer {
+  flex-basis: 20%;
+  order: 3; /* Assure this is the third element, at the bottom */
+}
+
+.container > .body {
+  flex: 1;
+  order: 2; /* Assure this is the second element, in the middle */
+}
+
+.css-grid {
+  display: grid;
+  grid-gap: 0px;  //grid-gap: 8px;
+  grid-template-columns: auto 52px; // two columns
+  height: 100%;
+  width: 100%;
+
+  .css-grid-tile {
+    &.left {
+      grid-column: 1 / 2;
+    }
+
+    &.right {
+      grid-column: 2 / 3;
+    }
+  }
+}

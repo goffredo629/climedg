@@ -1,0 +1,91 @@
+<mat-tab-group mat-stretch-tabs="false" mat-align-tabs="start">
+  <mat-tab label="Indici RSE">
+    <ng-template mat-tab-label>
+      <label matTooltip="Overview"><strong>{{'TOPMENU.Indici RSE' | translate}}</strong></label>
+    </ng-template>
+    <intro-ind-energetici></intro-ind-energetici>
+  </mat-tab>
+
+  <!-- <mat-tab label="DRO_OLD">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Drought' | translate}}"><strong>DRO_OLD</strong></label>
+    </ng-template>
+    <gl-scheda-old [grandezza]="'GRANDEZZE.Drought'" [variabile]="'drought'" [lblvariabile]="'DRO'" 
+               [qry_variabile]="'drought'" [unita_di_misura]="'day'" [indStagione]= "'3'">
+    </gl-scheda-old>
+  </mat-tab> -->
+
+  <!-- <mat-tab label="DRO-nc">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Drought' | translate}}"><strong>DRO-nc</strong></label>
+    </ng-template>
+    <gl-drought-nc></gl-drought-nc>
+  </mat-tab> -->
+
+  <mat-tab label="DRO">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Drought' | translate}}"><strong>DRO</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'drought'" [lblvariabile]="'DRO'" 
+        [grandezza]="'GRANDEZZE.Drought'" [qry_variabile]="'drought'" 
+        [unita_di_misura]="'day'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <mat-tab label="STO">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Storm' | translate}}"><strong>STO</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'storm'" [lblvariabile]="'STO'" 
+        [grandezza]="'GRANDEZZE.Storm'" [qry_variabile]="'storm'" 
+        [unita_di_misura]="'day'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+  
+  <mat-tab label="MUHZ">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.MUHZ' | translate}}"><strong>MUHZ</strong></label>
+    </ng-template>
+    <muhz></muhz>
+  </mat-tab>
+
+  <mat-tab label="WSL95">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.WSL95' | translate}}"><strong>WSL95</strong></label>
+    </ng-template>
+    <wsl95></wsl95>
+  </mat-tab>
+
+  <mat-tab label="FWI">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Forest Fire Weather Index' | translate}}"><strong>FWI</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'FWI'" [lblvariabile]="'FWI'" 
+        [grandezza]="'GRANDEZZE.Forest Fire Weather Index'" [qry_variabile]="'fwi'" 
+        [unita_di_misura]="''" [indStagione]= "'4'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'"
+        [graficoProiezioni]="false">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <!-- <mat-tab label="FWI">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Forest Fire Weather Index' | translate}}"><strong>FWI NEW</strong></label>
+    </ng-template>
+    <gl-scheda-new [grandezza]="'GRANDEZZE.Forest Fire Weather Index'" 
+        [variabile]="'FWI'" [lblvariabile]="'FWI'" 
+        [qry_variabile]="'fwi'" [unita_di_misura]="''" [indStagione]= "'4'"
+        [graficoProiezioni]="false"
+        [indPeriObs]="'1'" [indPeriFut]="'2'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab> -->
+
+  <!-- <mat-tab label="FWI-NC">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Forest Fire Weather Index' | translate}}"><strong>FWI-NC</strong></label>
+    </ng-template>
+    <gl-fwi-nc></gl-fwi-nc>
+  </mat-tab>
+</mat-tab-group> -->

@@ -1,0 +1,55 @@
+
+
+// #divIdLegendOnOff {
+//   text-align: center;
+//   padding: 0px 8px;
+//   display: inline-block;
+//   text-decoration: none;
+//   color: #000000;
+
+// }
+
+.legend .series-container {
+  text-align: center;
+}
+.legend .series-container .series {
+  padding: 0px 8px;
+  display: inline-block;
+}
+.legend .series-container .series a {
+  text-decoration: none;
+  color: #000000;
+}
+.legend .series-container .series a:hover {
+  color: #000000;
+  cursor: pointer;
+}
+
+#divIdGrafico ul li {
+  text-align: right;
+  color: red;
+}
+
+
+// #divIdGrafico .dygraph-label .dygraph-ylabel { transform: rotate(270deg); }
+// #divIdGrafico .dygraph-ylabel { transform: rotate(270deg); }
+
+// #divIdGrafico .dygraph-ylabel { font-size: 58px; text-shadow: red -2px 2px 2px; }
+// #divIdGrafico {   
+//   position: absolute;
+//   left: 100px; 
+// }
+
+// .button-close {
+//   justify-self: right;
+//   font-size: 20px;
+//   border: none;
+//   height: 30px;
+//   background-color: #FFFFFF;
+//   outline: none;
+//   color: #c04747;
+  
+//   &:hover {
+//       cursor: pointer;
+//   }
+// }

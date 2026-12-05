@@ -1,0 +1,82 @@
+<!-- <mat-accordion class="example-headers-align"> -->
+  <!-- <mat-expansion-panel [expanded]="step === 0" (opened)="setStep(0)" hideToggle>
+    <mat-expansion-panel-header>
+      <mat-panel-title>
+        Archivio
+      </mat-panel-title>
+      <mat-panel-description>
+        <mat-icon>dataset</mat-icon>
+      </mat-panel-description>
+     
+    </mat-expansion-panel-header>
+
+    <mat-form-field>
+      <mat-label>Archivio</mat-label>
+      <input matInput>
+    </mat-form-field>
+    <mat-action-row>
+      <button mat-button color="primary" (click)="nextStep()">Next</button>
+    </mat-action-row>
+  </mat-expansion-panel> -->
+
+
+
+  <mat-expansion-panel [expanded]="step === 0" (opened)="setStep(0)" hideToggle>
+    <mat-expansion-panel-header>
+      <!-- <mat-panel-title> Impostazioni</mat-panel-title> -->
+      <mat-panel-description> {{'MAPPE.Database' | translate}} {{curArchivio}} - 
+        {{'Scenario' | translate}} {{curScenario}} - 
+        {{curTipoRepsHisto | translate}} {{' '}}
+        <!-- <mat-icon>settings</mat-icon> -->
+      </mat-panel-description>
+    </mat-expansion-panel-header>
+    
+    <p>{{'REF: ' + refPeriodo + ' - '}} {{stagione | translate}}</p>
+    <select-general [arOpzioni]='ScenEmis' [iniOpt]='indScenEmis' lblTitolo='Scenario'
+      (selezionato)="onSelezScenario($event)">
+    </select-general>
+    <select-general [arOpzioni]='TipoRepsHisto' [iniOpt]='indTipoRepsHisto' lblTitolo='Val/BIAS' [traduci]="true"
+      (selezionato)="onslzTipoRepsHisto($event)">
+    </select-general>
+    
+<!-- FUT1 2 3 -->
+    <select-general [arOpzioni]='PeriodiFut' [iniOpt]='indPeriodoFut' lblTitolo='MAPPE.PeriodFut'
+      (selezionato)="onSelezPeriodo($event)">
+    </select-general>
+    <select-general [arOpzioni]='TipoRepsFut' [iniOpt]='indTipoRepsFut' lblTitolo='Val/Anom' [traduci]="true"
+      (selezionato)="onslzTipoRepsFut($event)">
+    </select-general>
+    
+    <mat-action-row>
+      <!-- <button mat-button color="warn" (click)="prevStep()">Previous</button> -->
+      <button mat-button color="primary" (click)="nextStep()">{{"Close" | translate}}</button>
+    </mat-action-row>
+  </mat-expansion-panel>
+
+
+
+  <!-- <mat-expansion-panel [expanded]="step === 2" (opened)="setStep(2)" hideToggle>
+    <mat-expansion-panel-header>
+      <mat-panel-title>
+        Scala temporale
+      </mat-panel-title>
+      <mat-panel-description>
+        Inform the date you wish to travel
+        <mat-icon>calendar_month</mat-icon>
+      </mat-panel-description>
+    </mat-expansion-panel-header>
+
+    <mat-form-field>
+      <mat-label>Date</mat-label>
+      <input matInput [matDatepicker]="picker" (focus)="picker.open()" readonly>
+    </mat-form-field>
+    <mat-datepicker #picker></mat-datepicker>
+
+    <mat-action-row>
+      <button mat-button color="warn" (click)="prevStep()">Previous</button>
+      <button mat-button color="primary" (click)="nextStep()">End</button>
+    </mat-action-row>
+  </mat-expansion-panel> -->
+
+<!-- </mat-accordion> -->
+

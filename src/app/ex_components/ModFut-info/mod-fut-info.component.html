@@ -1,0 +1,21 @@
+  <mat-expansion-panel [expanded]="step === 0" (opened)="setStep(0)" hideToggle>
+    <mat-expansion-panel-header>
+      <!-- <mat-panel-title> Impostazioni</mat-panel-title> -->
+      <mat-panel-description> {{'MAPPE.Database' | translate}} {{archivioMods}} - 
+        {{curPeri}} - 
+        {{curTipoReps | translate}} {{' '}}
+        <!-- <mat-icon>settings</mat-icon> -->
+      </mat-panel-description>
+    </mat-expansion-panel-header>
+
+    <select-general [arOpzioni]='PeriodiFut' [iniOpt]='indPeriodoFut' lblTitolo='MAPPE.PeriodFut'
+      (selezionato)="onSelezPeriodo($event)">
+    </select-general>
+    <select-general [arOpzioni]='TipoReps' [iniOpt]='indTipoReps' lblTitolo='Val/Anom' [traduci]="true"
+      (selezionato)="onSelezTipoReps($event)">
+    </select-general>
+    
+    <mat-action-row>
+      <button mat-button color="primary" (click)="nextStep()">{{"Close" | translate}}</button>
+    </mat-action-row>
+  </mat-expansion-panel>

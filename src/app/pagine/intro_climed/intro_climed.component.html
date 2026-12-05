@@ -1,0 +1,341 @@
+<div class="container">
+  <div *ngIf="linguaItaliano; else linguaInglese">
+    <!-- <p>ITALIANO</p> -->
+    <div class="header">
+      <h1>CLIMED per il Sistema Energetico Nazionale</h1>
+      <!-- <p>{{this.linguacorrente}}   </p> -->
+      <button mat-raised-button (click)="downloadPDF('Guida_CLIMED.pdf')">Guida alla consultazione</button>
+    </div>
+
+    <div class="row">
+      <div class="col-8" style="text-align: justify">
+        <p>I Cambiamenti Climatici (CC) possono avere impatti non trascurabili in ambito sociale, ambientale,
+          industriale,
+          economico.</p>
+        <p>Il settore energetico è fondamentale per la vita dei singoli cittadini nonché per le diverse attività,
+          basti pensare che possono esserci conseguenze molto gravi in caso di interruzioni di corrente con effetti
+          a cascata per le telecomunicazioni, i trasporti, gli impianti di trattamento delle acque, i servizi sanitari,
+          le forniture alimentari, etc. </p>
+        <p>Il settore energetico contribuisce per circa tre quarti delle emissioni globali di gas serra (World Research
+          Institute, 2023) ma, allo stesso tempo, è significativamente impattato direttamente e/o indirettamente dalle
+          variazioni climatiche graduali (per esempio, l’innalzamento delle temperature) e dagli eventi meteorologici
+          estremi (per esempio, venti forti, precipitazioni intense).</p>
+        <p>C’è un urgente bisogno di disporre di un piano d’azione armonizzato per individuare soluzioni
+          clima-resilienti
+          capaci di assicurare il necessario livello di affidabilità riguardo la produzione e la fornitura energetica.
+        </p>
+        <p>CLIMED risponde alla necessità di conoscere quali saranno le condizioni climatiche attese nel futuro per la
+          gestione e la pianificazione del sistema energetico nazionale. </p>
+      </div>
+      <div class="col-4">
+        <div>
+          <img style="width: 100%; max-width: 500px;" alt="pannelli_pale_tralicci" src="assets/img/Climed_pannelli.jpg">
+        </div>
+      </div>
+    </div>
+
+    <div class="row col-12" style="text-align: justify">
+      Le proiezioni climatiche sono elaborate da:
+      <ul>
+        <li>
+          <p>
+            <strong>12 simulazioni climatiche</strong> (Tab. 1) realizzate nell’ambito del Progetto Europeo
+            <a href="http://www.euro-cordex.net/" target="_blank">Euro-CORDEX</a> alla risoluzione di 0.11 gradi (~12
+            km) e descrivono
+            le
+            condizioni
+            climatiche dal 1971 al 2100 sotto tre diverse ipotesi di forzanti antropiche, i cosiddetti
+            <em>Representative
+              Concentration Pathways</em> (RCP) (Van Vuuren et al., 2011).
+          </p>
+          <p>Gli RCP descrivono tre diversi percorsi emissivi di gas serra lungo il 21° secolo, sotto diverse ipotesi di
+            sviluppo socioeconomico e tecnologico:</p>
+          <ul>
+            <li>
+              <strong>RCP8.5</strong> è uno scenario emissivo elevato, senza mitigazione dei gas-serra, per il quale il
+              forcing radiativo raggiunge un valore
+              superiore a 8,5 W/m<sup>2</sup> entro il 2100 e continua a crescere per un certo tempo;
+            </li>
+            <li>
+              <strong>RCP4.5</strong> è uno scenario emissivo intermedio, con riduzione parziale delle emissioni, la cui
+              forzante radiativa si stabilizza a fine secolo attorno a 4.5 W/m<sup>2</sup>;
+            </li>
+            <li>
+              <strong>RCP2.6</strong> è uno scenario emissivo basso, di forte mitigazione delle emissioni, la cui
+              forzante
+              radiativa si stabilizza a fine secolo attorno a 2.6 W/m<sup>2</sup>.
+            </li>
+          </ul>
+          <p></p>
+          <table mat-table [dataSource]="dataSource" class="mat-elevation-z8 demo-table">
+            <!-- id Column -->
+            <ng-container matColumnDef="demo-id">
+              <th mat-header-cell *matHeaderCellDef> Id </th>
+              <td mat-cell *matCellDef="let element"> {{element.id}} </td>
+            </ng-container>
+
+            <!-- Model Name Column -->
+            <ng-container matColumnDef="demo-name">
+              <th mat-header-cell *matHeaderCellDef> Model simulation </th>
+              <td mat-cell *matCellDef="let element"> {{element.nameMod}} </td>
+            </ng-container>
+
+            <!-- Rcp8.5 Column -->
+            <ng-container matColumnDef="demo-rcp85">
+              <th mat-header-cell *matHeaderCellDef> RCP8.5 </th>
+              <td mat-cell *matCellDef="let element"> {{element.rcp85}} </td>
+            </ng-container>
+
+            <!-- Rcp4.5 Column -->
+            <ng-container matColumnDef="demo-rcp45">
+              <th mat-header-cell *matHeaderCellDef> RCP4.5 </th>
+              <td mat-cell *matCellDef="let element"> {{element.rcp45}} </td>
+            </ng-container>
+
+            <!-- Rcp2.6 Column -->
+            <ng-container matColumnDef="demo-rcp26">
+              <th mat-header-cell *matHeaderCellDef> RCP2.6 </th>
+              <td mat-cell *matCellDef="let element"> {{element.rcp26}} </td>
+            </ng-container>
+
+            <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+            <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+          </table>
+          <p>
+            Elenco delle simulazioni Euro-CORDEX considerate con indicata la
+            disponibilità dei dati per RCP (X). Il nome della simulazione identifica
+            l’istituto di ricerca che ha realizzato la simulazione, il modello di circolazione
+            globale e il modello climatico regionale innestato sull’Europa
+          </p>
+        </li>
+        <li>
+          <strong>MERIDA</strong> (Bonanno et al, 2019, <a href="https://merida.rse-web.it"
+            target="_blank">https://merida.rse-web.it</a>), dataset di riferimento
+          per la descrizione della climatologia storica e per la correzione degli errori
+          sistematici (bias correction) della variabile temperatura fornita dai modelli.
+        </li>
+      </ul>
+      CLIMED permette di visualizzare:
+      <ul>
+        <li>
+          <a routerLink="/var_meteo_schede">variabili meteorologiche </a>
+        </li>
+        <li>
+          <a routerLink="/indici_etccdi_schede">indici di estremi climatici ETCCDI</a> (Expert Team on Climate Change Detection
+          and Indices)
+        </li>
+        <li>
+          <a routerLink="/indici_energetici_schede">indici di estremi climatici RSE</a> (Resilient and Sustainable Energy
+          system)
+        </li>
+      </ul>
+      Per ogni variabile o indice è possibile effettuare un'analisi climatica, sia nel passato che nel futuro,
+      consultando la pagina corrispondente, strutturata in quattro pannelli, che mostrano scenari climatici su
+      scala temporale annuale e/o stagionale, a scelta dell'utente:
+      <ul>
+        <li>
+          nella prima riga sono visualizzate le mappe per il periodo 1986-2005 o 2006-2019, ottenute da MERIDA
+          (a sinistra) e dalla media dei modelli (ensemble, a destra).
+        </li>
+        <li>
+          nella seconda riga sono visualizzate le mappe della media dei modelli (ensemble) per il periodo di
+          riferimento REF= 1971-2000 (a sinistra) e nel futuro (a destra) a breve (2021-2050) o medio (2041-2070)
+          o lungo (2071-2100) termine, per la configurazione RCP selezionata.
+        </li>
+      </ul>
+      <p>
+        Le proiezioni future possono essere raffigurate anche tramite le anomalie rispetto allo scenario REF,
+        intendendo per anomalie le differenze tra i valori della proiezione futura rispetto a quelli del periodo
+        di riferimento. Questa modalità di visualizzazione è consigliata perché permette di cogliere più
+        chiaramente le variazioni attese.
+      </p>
+      <p>Inoltre, per ogni regione italiana si possono evidenziare i trend della variabile selezionata fino al 2100.</p>
+      <p><strong>Bibliografia</strong></p>
+      <ul style="list-style-type: none; line-height:140%">
+        <small>
+          <li>Bonanno R, Lacavalla M, Sperati S (2019) A new high-resolution Meteorological. Q J R Meteorol, pp. 1-24,
+            2019. DOI: 10.1002/qj.3530</li>
+          <li>Van Vuuren D.P. et al. (2011) The representative concentration pathways: an overview,” Climatic Change,
+            vol. 109,
+            no. DOI 10.1007/s10584-011-0148-z, pp. 5–31, 2011</li>
+          <li>WMO (World Meteorological Organisation) (2009), Guidelines on Analysis of extremes in a changing climate
+            in support of informed decisions for adaptation, Climate Data and Monitoring WCDMP-No. 7.</li>
+          <li>World Research Institute. State of Climate Actions 2023 </li>
+        </small>
+      </ul>
+    </div>
+  </div>
+
+
+  <ng-template #linguaInglese>
+    <!-- <p>ENGLISH</p> -->
+    <div class="header">
+      <h1>CLIMED for the National Energy System </h1>
+      <!-- <p>{{this.linguacorrente}}   </p> -->
+      <button mat-raised-button (click)="downloadPDF('CLIMED_Guide.pdf')">Consultation guide</button>
+    </div>
+
+    <div class="row">
+      <div class="col-8" style="text-align: justify">
+        <p>Climate Change (CC) can have non-negligible social, environmental, industrial, and economic impacts.</p>
+        <p>The energy sector is fundamental to the lives of individual citizens as well as to various activities,
+          suffice it to
+          say that there can be very serious consequences in the event of power outages with knock-on effects for
+          telecommunications, transport, water treatment plants, health services, food supplies, etc. </p>
+        <p>The energy sector contributes about three quarters of global greenhouse gas emissions (World Research
+          Institute,
+          2023) but, at the same time, is significantly impacted directly and/or indirectly by gradual climate changes
+          (e.g.
+          rising temperatures) and extreme weather events (e.g. high winds, heavy rainfalls).</p>
+        <p>There is an urgent need for a harmonized action plan to identify climate-resilient solutions capable of
+          ensuring the
+          necessary level of reliability with regard to energy production and supply.</p>
+        <p>CLIMED addresses the need-to-know what climate conditions are expected in the future for the management and
+          planning
+          of the national energy system.</p>
+      </div>
+      <div class="col-4">
+        <div>
+          <img style="width: 100%; max-width: 500px;" alt="pannelli_pale_tralicci" src="assets/img/Climed_pannelli.jpg">
+        </div>
+      </div>
+    </div>
+
+    <div class="row col-12" style="text-align: justify">
+      The climate projections are elaborated from:
+      <ul>
+        <li>
+          <p>
+            <strong>12 climate simulations</strong> (Tab. 1) carried out within the European Project
+            <a href="http://www.euro-cordex.net/" target="_blank">Euro-CORDEX</a> at a resolution of 0.11 degrees (~12
+            km) and describe
+            climate
+            conditions from 1971 to 2100 under three different assumptions of anthropogenic forcings, the so-called
+            <em>Representative
+              Concentration Pathways</em> (RCPs) (Van Vuuren et al., 2011).
+          </p>
+          <p>The RCPs describe three different greenhouse gas emission pathways along the 21st century under different
+            assumptions
+            of socio-economic and technological development:</p>
+          <ul>
+            <li>
+              <strong>RCP8.5</strong> is an high emissive scenario, without greenhouse gas mitigation, for which
+              radiative forcing
+              reaches greater than 8.5 W/m<sup>2</sup> by 2100 and continues to rise for some amount of time;
+            </li>
+            <li>
+              <strong>RCP4.5</strong> 5 is an intermediate emission scenario, with partial emission reduction, in which
+              radiative
+              forcing is stabilized at approximately 4.5 W/m<sup>2</sup> after 2100;
+            </li>
+            <li>
+              <strong>RCP2.6</strong> is a low emission scenario, with strong mitigation of emissions, in which
+              radiative forcing is
+              stabilized at approximately 2.6 W/m<sup>2</sup> after 2100.
+            </li>
+          </ul>
+          <p></p>
+          <table mat-table [dataSource]="dataSource" class="mat-elevation-z8 demo-table">
+            <!-- id Column -->
+            <ng-container matColumnDef="demo-id">
+              <th mat-header-cell *matHeaderCellDef> Id </th>
+              <td mat-cell *matCellDef="let element"> {{element.id}} </td>
+            </ng-container>
+
+            <!-- Model Name Column -->
+            <ng-container matColumnDef="demo-name">
+              <th mat-header-cell *matHeaderCellDef> Model simulation </th>
+              <td mat-cell *matCellDef="let element"> {{element.nameMod}} </td>
+            </ng-container>
+
+            <!-- Rcp8.5 Column -->
+            <ng-container matColumnDef="demo-rcp85">
+              <th mat-header-cell *matHeaderCellDef> RCP8.5 </th>
+              <td mat-cell *matCellDef="let element"> {{element.rcp85}} </td>
+            </ng-container>
+
+            <!-- Rcp4.5 Column -->
+            <ng-container matColumnDef="demo-rcp45">
+              <th mat-header-cell *matHeaderCellDef> RCP4.5 </th>
+              <td mat-cell *matCellDef="let element"> {{element.rcp45}} </td>
+            </ng-container>
+
+            <!-- Rcp2.6 Column -->
+            <ng-container matColumnDef="demo-rcp26">
+              <th mat-header-cell *matHeaderCellDef> RCP2.6 </th>
+              <td mat-cell *matCellDef="let element"> {{element.rcp26}} </td>
+            </ng-container>
+
+            <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+            <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+          </table>
+          <p>
+            List of Euro-CORDEX simulations considered with data availability for RCP indicated (X). The name of the
+            simulation
+            identifies the research institute that carried out the simulation, the global circulation model and the
+            regional climate
+            model grafted onto Europe.
+          </p>
+        </li>
+        <li>
+          <strong>MERIDA</strong> (Bonanno et al, 2019, <a href="https://merida.rse-web.it"
+            target="_blank">https://merida.rse-web.it</a>), the
+          reference dataset for the description of historical climatology and for the systematic error correction (bias
+          correction) of the model temperatures.
+        </li>
+      </ul>
+      CLIMED let to display:
+      <ul>
+        <li>
+          <a routerLink="/var_meteo_schede">meteorological variables</a>
+        </li>
+        <li>
+          <a routerLink="/indici_etccdi_schede">climate extreme indices from ETCCDI</a> (Expert Team on Climate Change
+          Detection and Indices)
+        </li>
+        <li>
+          <a routerLink="/indici_energetici_schede">RSE climate extreme indices</a> (Resilient and Sustainable Energy system)
+        </li>
+      </ul>
+      For each variable or index, it is possible to carry out a climate analysis, both in the past and in the future, by
+      consulting the corresponding page, structured in four panels, which show climate scenarios on a yearly and/or
+      seasonal
+      time scale, as chosen by the user:
+      <ul>
+        <li>
+          the first line displays maps for the period 1986-2005 or 2006-2019, obtained from MERIDA (left) and the
+          average of the
+          models (ensemble, right).
+        </li>
+        <li>
+          the second row shows maps of the model average (ensemble) for the reference period REF= 1971-2000 (left) and
+          in the
+          future (right) in the short (2021-2050) or medium (2041-2070) or long (2071-2100) term, for the selected RCP
+          configuration.
+        </li>
+      </ul>
+      <p>
+        Future projections can also be depicted by means of anomalies compared to the REF scenario, whereby anomalies
+        are the
+        differences between the values of the future projection and those of the reference period. This visualization
+        mode is
+        recommended because it allows the expected changes to be grasped more clearly.
+        In addition, trends of the selected variable up to 2100 can be shown for each Italian region.
+      </p>
+      <p>In addition, trends of the selected variable up to 2100 can be shown for each Italian region.</p>
+      <p><strong>Bibliography</strong></p>
+      <ul style="list-style-type: none; line-height:140%">
+        <small>
+          <li>Bonanno R, Lacavalla M, Sperati S (2019) A new high-resolution Meteorological. Q J R Meteorol, pp. 1-24,
+            2019. DOI: 10.1002/qj.3530</li>
+          <li>Van Vuuren D.P. et al. (2011) The representative concentration pathways: an overview,” Climatic Change,
+            vol. 109,
+            no. DOI 10.1007/s10584-011-0148-z, pp. 5–31, 2011</li>
+          <li>WMO (World Meteorological Organisation) (2009), Guidelines on Analysis of extremes in a changing climate
+            in support of informed decisions for adaptation, Climate Data and Monitoring WCDMP-No. 7.</li>
+          <li>World Research Institute. State of Climate Actions 2023 </li>
+        </small>
+      </ul>
+    </div>
+  </ng-template>
+</div>

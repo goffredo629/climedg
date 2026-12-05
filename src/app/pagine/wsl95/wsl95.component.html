@@ -1,0 +1,90 @@
+<div class="container">
+  <div *ngIf="linguaItaliano; else linguaInglese">
+    <!-- <p>ITALIANO</p> -->
+    <div class="header">
+      <h3>WSL95 - Wet Snow Load 95</h3>
+    </div>
+
+    <div class="row">
+      <div class="col-4" style="text-align: justify">
+        <p>Gli eventi di neve bagnata hanno una scala temporale e spaziale molto ridotta. Pertanto, i loro valori
+          mediati su un periodo di vent'anni sono molto piccoli e, quindi, non destano preoccupazione. Invece,
+          i valori di WSL95, ovvero i carichi di neve bagnata del 95° percentile, descrivendo i carichi maggiori,
+          sono di interesse perché rappresentano le condizioni di maggior rischio di guasto per le linee aeree.</p>
+        <p>Le mappe di WSL95 evidenziano che nei prossimi decenni gli eventi di neve bagnata diminuiranno in
+          generale alle quote medie e basse, poiché le precipitazioni prevarranno sulle nevicate a causa del
+          riscaldamento globale. Questa tendenza negativa sarà più pronunciata nel percorso RCP8.5 rispetto a
+          quello RCP4.5. D'altra parte, nella seconda parte del secolo, gli eventi di neve umida potrebbero
+          intensificarsi in inverno sulle vette elevate, finora risparmiate a causa delle temperature fredde
+          che le hanno caratterizzate finora.</p>
+        <div class="col-6">
+          <div>
+            <img style="width: 100%; max-width: 300px;" alt="termometro" src="assets/img/sezioneManicotto.png">
+          </div>
+        </div>
+        <div class="col-6">
+          <div>
+            <img style="width: 100%; max-width: 300px;" alt="termometro" src="assets/img/manicotto_malgaCiapela.png">
+          </div>
+        </div>
+      </div>
+      <div class="col-4">
+        <div>
+          <p><strong>RCP85</strong></p>
+          <img style="width: 100%; max-width: 800px;" alt="termometro" src="assets/img/WSP95_PCP8.5.jpg">
+        </div>
+      </div>
+      <div class="col-4">
+        <div>
+          <p><strong>RCP45</strong></p>
+          <img style="width: 100%; max-width: 800px;" alt="termometro" src="assets/img/WSL95_RCP4.5.jpg">
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <ng-template #linguaInglese>
+    <!-- <p>ENGLISH</p> -->
+    <div class="header">
+      <h3>WSL95 - Wet Snow Load 95</h3>
+    </div>
+
+    <div class="row">
+      <div class="col-4" style="text-align: justify">
+        <p>Wet snow events have a very small temporal and spatial scale. Therefore, their average values,
+          calculated over a 20-year period, are very small and therefore not a cause for concern. In
+          contrast, the WSL95 values, i.e. the 95th percentile wet snow loads, which describe the highest
+          loads, are of interest because they represent the conditions of greatest risk of failure for
+          overhead lines.</p>
+        <p>The WSL95 maps show that wet snow events will generally decrease in the coming decades at medium
+          and low altitudes, as precipitation will prevail over snowfall due to global warming. This
+          negative trend will be more pronounced in RCP8.5 than in RCP4.5. On the other hand, in the second
+          half of the century, wet snow events could intensify in winter on the high peaks, which have so
+          far been spared due to the cold temperatures that have characterized them so far.</p>
+        <div class="col-6">
+          <div>
+            <img style="width: 100%; max-width: 300px;" alt="termometro" src="assets/img/sezioneManicotto.png">
+          </div>
+        </div>
+        <div class="col-6">
+          <div>
+            <img style="width: 100%; max-width: 300px;" alt="termometro" src="assets/img/manicotto_malgaCiapela.png">
+          </div>
+        </div>
+      </div>
+      <div class="col-4">
+        <div>
+          <p><strong>RCP85</strong></p>
+          <img style="width: 100%; max-width: 800px;" alt="termometro" src="assets/img/WSP95_PCP8.5.jpg">
+        </div>
+      </div>
+      <div class="col-4">
+        <div>
+          <p><strong>RCP45</strong></p>
+          <img style="width: 100%; max-width: 800px;" alt="termometro" src="assets/img/WSL95_RCP4.5.jpg">
+        </div>
+      </div>
+    </div>
+  </ng-template>
+</div>

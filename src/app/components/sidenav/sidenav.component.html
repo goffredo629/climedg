@@ -1,0 +1,43 @@
+<mat-drawer-container class="example-container" hasBackdrop="true">
+  <mat-drawer #drawer mode="side">
+    <mat-toolbar>Menu</mat-toolbar>
+    <mat-nav-list>
+      <a mat-list-item routerLink="/generale">Generale</a>
+      <a mat-list-item routerLink="/var_meteo">VARIABILI METEO</a>
+      <a mat-list-item routerLink="/indici_etccdi">INDICI ETCCDI</a>
+      <a mat-list-item routerLink="/indici_energetici">INDICI ENERGETICI</a>
+    </mat-nav-list>
+  </mat-drawer>
+  <mat-drawer-content>
+
+    <!-- <button mat-raised-button (click)="drawer.toggle()">Toggle drawer</button> -->
+    <mat-toolbar color="primary">
+      <button type="button" aria-label="Toggle sidenav"
+        mat-icon-button
+        (click)="drawer.toggle()"
+
+      > 
+      <!-- x menu fisso  togliere *ngIf="isHandset$ | async"-->
+        <mat-icon aria-label="Side nav toggle icon">menu</mat-icon>
+      </button>
+      <span>CLIMED - CLImate analysis over MEDiterranean Region with focus over Italy</span>
+      <span class="example-spacer"></span>
+      <div style="float: right;">
+        <mat-form-field appearance="fill">
+          <mat-label >{{ 'choose_language' | translate }}</mat-label>
+          <mat-select  (selectionChange)="selectLanguage($event)">
+            <!-- <mat-option>None</mat-option> -->
+            <mat-option value="it-IT"> {{ 'language.italian' | translate }} </mat-option>
+            <mat-option value="en-US"> {{ 'language.english' | translate }} </mat-option>
+            <mat-option value="fr-FR"> {{ 'language.french' | translate }} </mat-option>
+            <mat-option value="de-DE"> {{ 'language.german' | translate }} </mat-option>
+          </mat-select>
+        </mat-form-field>     
+      </div>
+    </mat-toolbar>
+    
+    <!-- Add Content Here -->    
+    <router-outlet></router-outlet>
+
+  </mat-drawer-content>
+</mat-drawer-container>

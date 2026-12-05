@@ -1,0 +1,74 @@
+<div class="container">
+
+  <div class="header">
+    <div class="row" style="text-align: justify">
+      <div>
+        <h1> CLIMED </h1>
+        <div *ngIf="linguaItaliano; else linguaInglese">
+          <!-- <p>ITALIANO</p> -->
+          <p>Il sito <strong>CLIMED</strong> (<strong>CLImate analysis over MEDiterranean Region</strong>) permette la
+            visualizzazione grafica di proiezioni climatiche per l’Italia, con risoluzione spaziale 7 km, attese sotto
+            diverse
+            ipotesi di riscaldamento globale fino al 2100.
+            CLIMED nasce come strumento di supporto alla pianificazione del Sistema Energetico Nazionale ma può essere
+            di
+            interesse anche per altri settori strategici, oltre che per le amministrazioni pubbliche dal livello
+            nazionale a
+            quello locale.
+          </p>
+        </div>
+        <ng-template #linguaInglese>
+          <!-- <p>ENGLISH</p> -->
+          <p> The <strong>CLIMED</strong> web-site (<strong>CLImate analysis over MEDiterranean Region</strong>) allows
+            the graphic visualization of climate
+            projections for Italy, with a spatial resolution of 7 km, expected until 2100 under different global warming
+            conditions.
+            CLIMED was created as a tool to support the planning of the National Energy System but may also be of
+            interest to
+            other strategic sectors, as well as to public administrations from national to local level.
+          </p>
+        </ng-template>
+        <!-- <p>{{ 'HOME.descrizione' | translate }}</p> -->
+      </div>
+    </div>
+  </div>
+
+  <mat-grid-list cols="2" rowHeight="4:2" gutterSize="10px">
+
+    <mat-grid-tile routerLink="/climed" style="cursor:pointer;">
+      <mat-grid-tile-header routerLink="/climed">
+        <p><strong>{{ 'HOME.titolo_AS' | translate }}</strong></p>
+      </mat-grid-tile-header>
+      <img style="width: 100%;" alt="logo" src="assets/img/logo_CLIMED_RSE.png" />
+    </mat-grid-tile>
+
+    <mat-grid-tile routerLink="/var_meteo_schede" style="cursor:pointer;">
+      <mat-grid-tile-header>
+        <p><strong>{{ 'HOME.titolo_AD' | translate }}</strong></p>
+      </mat-grid-tile-header>
+      <img style="width: 100%;" alt="logo" src="assets/img/termometro.jpg" />
+    </mat-grid-tile>
+
+    <mat-grid-tile routerLink="/indici_etccdi_schede" style="cursor:pointer;">
+      <mat-grid-tile-header>
+        <p><strong>{{ 'HOME.titolo_BS' | translate }}</strong></p>
+      </mat-grid-tile-header>
+      <img style="width: 100%;" alt="logo" src="assets/img/alluvione.jpg" />
+    </mat-grid-tile>
+
+    <mat-grid-tile routerLink="/indici_energetici_schede" style="cursor:pointer;">
+      <mat-grid-tile-header>
+        <p><strong>{{ 'HOME.titolo_BD' | translate }}</strong></p>
+      </mat-grid-tile-header>
+      <img style="width: 100%;" alt="logo" src="assets/img/extreme_pilone2.jpg" />
+    </mat-grid-tile>
+
+  </mat-grid-list>
+
+
+  <!-- <div class="footer">
+    <small>Il sito è stato sviluppato da RSE S.p.A. (link RSE), finanziato dal Fondo di Ricerca per il Sistema Elettrico 
+      nell’ambito del Piano Triennale 2022-2024 (DM MITE n. 337, 15.09.2022), in ottemperanza al DM 16 aprile 2018.</small>
+  </div> -->
+
+</div>

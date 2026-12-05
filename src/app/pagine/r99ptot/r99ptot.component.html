@@ -1,0 +1,138 @@
+<mat-grid-list cols="9" rowHeight="400px" [gutterSize]="'10px'">
+  <mat-grid-tile colspan="3" rowspan="2" >
+    <mat-card class="dashboard-card">
+      <mat-card-header>
+        <mat-card-title><h3>{{ grandezza | translate }}</h3></mat-card-title>
+        <!-- <mat-card-subtitle>{{ scenarioObs | translate }} - {{'MAPPE.Temporal scale' | translate}} {{curStag | translate}}</mat-card-subtitle> -->
+      </mat-card-header>
+      <panel-info [ArchivioObs]='curArchivioObs'
+                  [PeriodiPassato]= 'PeriodiPassato' 
+                  [indPeri] = 'indPeriObs'
+                  [Stagioni]= 'Stagioni' 
+                  [indStagione] = 'indStagione'
+                  (selezPeriodo)="onSelezPeriodoPassato($event)"
+                  (selezStagione)="onSelezStagione($event)"
+              
+                  [ArchivioMods]='curArchivioMods'
+                  [ScenEmis] = 'ScenEmis'
+                  [indScenEmis] = 'indScenEmis'
+                  (selezScenario)="onSelezScenEmis($event)" 
+                  [PeriodoRefModelli]='PeriodoRefModelli.viewValue'
+              
+                  [PeriodiFut] = 'PeriodiFuturo'
+                  [indPeriodoFut] = 'indPeriFut'   
+                  [TipoRepsFut] = 'TipoRepsModFut'
+                  [indTipoRepsFut] = 'indTipoRepsModFut' 
+                  (selezPeriodoFut)="onSelezPeriodoFut($event)" 
+                  (selezTipoRepsFut)="onSelezTipoRepsModFut($event)"         
+      >
+      </panel-info>
+      <mat-card-content>
+        <h5>{{ titoloDescrizione | translate }}</h5>
+        <p><small>{{descrizione | translate }}</small></p>
+      </mat-card-content>
+    </mat-card>
+  </mat-grid-tile>
+
+  <mat-grid-tile colspan="3" >
+    <div class="container">
+      <section class="header">
+          <section class="header-start">
+            {{curArchivioObs.toUpperCase()}} - {{curPeriObs}} - {{curStag | translate}}
+          </section>
+      </section>
+      <!-- <section class="footer"> footer </section> -->
+      <section class="body">
+        <div class="css-grid">
+          <div class="css-grid-tile left">
+            <map-ref [map]="mapRianalisi" class="map"></map-ref>
+          </div>
+          <div class="css-grid-tile right">
+            <div> <img src={{imgScalaValore}} alt="" display="block" margin="auto"> </div>
+          </div>
+        </div>
+      </section>
+  </div>
+    <!-- <div class="css-grid">
+      <div class="css-grid-tile left">
+        <map-ref [map]="mapRianalisi" class="map"></map-ref>
+      </div>
+      <div class="css-grid-tile right">
+        <div> <img src={{imgScalaValore}} alt="" display="block" margin="auto"> </div>
+      </div>
+    </div> -->
+    <!-- <mat-grid-tile-header>
+      {{curArchivioObs.toUpperCase()}} - {{curPeriObs}} - {{curStag | translate}}
+    </mat-grid-tile-header> -->
+  </mat-grid-tile>
+
+  <mat-grid-tile colspan="3">
+    <div class="container">
+      <section class="header">
+        <section class="header-start">
+          ensemble {{labelcurArchivioMods}} - {{curScenEmis}} - {{curPeriObs}} - {{curStag | translate}}
+        </section>
+      </section>
+      <!-- <section class="footer"> footer </section> -->
+      <section class="body">
+        <div class="css-grid">
+          <div class="css-grid-tile left">
+            <map-ref [map]="mapModRef23" class="map"></map-ref>
+          </div>
+          <div class="css-grid-tile right">
+            <div> <img src={{imgScalaValore}} alt="" display="block" margin="auto"> </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </mat-grid-tile>
+
+  <mat-grid-tile colspan="3">
+    <div class="container">
+      <section class="header">
+        <section class="header-start">
+          ensemble {{labelcurArchivioMods}} - {{curScenEmis}} - {{this.PeriodoRefModelli.viewValue}} - 
+          {{curStag | translate}}
+        </section>
+      </section>
+      <!-- <section class="footer"> footer </section> -->
+      <section class="body">
+        <div class="css-grid">
+          <div class="css-grid-tile left">
+            <map-ref [map]="mapModRef1" class="map"></map-ref>
+          </div>
+          <div class="css-grid-tile right">
+            <div>
+              <img src={{imgScalaValore}} alt="" display="block" margin="auto">
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </mat-grid-tile>
+
+  <mat-grid-tile colspan="3">
+    <div class="container">
+      <section class="header">
+        <section class="header-start">
+          ensemble {{labelcurArchivioMods}} - {{curScenEmis}} - {{curTipoRepsModFut | translate}} - {{curPeriFut}} -
+          {{curStag | translate}}
+        </section>
+      </section>
+      <!-- <section class="footer"> footer </section> -->
+      <section class="body">
+        <div class="css-grid">
+          <div class="css-grid-tile left">
+            <map-ref [map]="mapModFut" class="map"></map-ref>
+          </div>
+          <div class="css-grid-tile right">
+            <div>
+              <img src={{imgScalamapModFut}} alt="" display="block" margin="auto">
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </mat-grid-tile>
+</mat-grid-list>
+

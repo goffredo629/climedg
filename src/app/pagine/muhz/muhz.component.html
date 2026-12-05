@@ -1,0 +1,46 @@
+<div class="container">
+  <div *ngIf="linguaItaliano; else linguaInglese">
+    <!-- <p>ITALIANO</p> -->
+    <div class="header">
+      <h3>MUHZ - Multi-hazards </h3>
+    </div>
+
+    <div class="row">
+      <div class="col-4" style="text-align: justify">
+        <p>Se nel periodo 1971-2000 le condizioni meteorologiche particolarmente avverse (quali precipitazioni estreme,
+          venti molto forti, lunghi periodi siccitosi, ondate di calore frequenti) hanno colpito l’Italia raramente,
+          tali condizioni diventeranno più severe nei prossimi decenni sull’intero il Paese, e colpiranno soprattutto
+          la Pianura Padana, le aree costiere adriatiche, la Puglia e le regioni centrali tirreniche.
+          L’esacerbazione di tali condizioni aumenta con la forzante antropogenica.</p>
+      </div>
+      <div class="col-8">
+        <div>
+          <img style="width: 100%; max-width: 800px;" alt="termometro" src="assets/img/MUHZ.jpg">
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <ng-template #linguaInglese>
+    <!-- <p>ENGLISH</p> -->
+    <div class="header">
+      <h3>MUHZ - Multi-hazards </h3>
+    </div>
+
+    <div class="row">
+      <div class="col-4" style="text-align: justify">
+        <p>While in the period 1971-2000 Italy was rarely affected by particularly adverse weather conditions (such as
+          extreme rainfall, very strong winds, long periods of drought, frequent heat waves), in the coming decades
+          these conditions will become more severe over the entire country and will mainly affect the Po Valley,
+          the Adriatic coastal areas, Apulia and the central Tyrrhenian regions. The exacerbation of these
+          conditions will increase with anthropic forcing.</p>
+      </div>
+      <div class="col-8">
+        <div>
+          <img style="width: 100%; max-width: 800px;" alt="termometro" src="assets/img/MUHZ.jpg">
+        </div>
+      </div>
+    </div>
+  </ng-template>
+</div>

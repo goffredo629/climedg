@@ -1,0 +1,238 @@
+<div class="container">
+  <div *ngIf="linguaItaliano; else linguaInglese">
+    <!-- <p>ITALIANO</p> -->
+    <div class="header">
+      <h1>Variazioni climatiche degli eventi estremi - Indici RSE</h1>
+      <h2>Resilient and Sustainable Energy system indices</h2>
+    </div>
+
+    <div class="row">
+      <div class="col-8" style="text-align: justify">
+        <p>Allo scopo di permettere un’analisi delle condizioni climatiche particolarmente critiche per il Sistema
+          energetico nazionale, sono stati
+          definiti i tre indici multi-hazard RSE (Faggian e Trevisiol, 2024):</p>
+        <ul>
+          <li><strong>DRO</strong> (<em>Droughts</em>): numero di giorni per anno o stagione con Tx > 25°C (SU) e
+            R<sub>5rm</sub>
+            < 0.5 mm/d, ove R<sub>5rm</sub> è la media mobile di R su 5 giorni
+          </li>
+          <li><strong>STO</strong> (<em>Storms</em>): numero di giorni per anno con W > W75 e R<sub>3rm</sub>>
+            RR99<sub>3rm</sub>, ove W75 = 75° percentile in REF, RR99<sub>3rm</sub> è il 99°
+            percentile di R<sub>3rm</sub>, media mobile su 3 giorni di R in REF</li>
+          <li><strong>MUHZ</strong> (<em>Multi-hazards</em>): presenza di una o più minacce, descritte dal superamento
+            di soglie di pericolo specifiche per
+            ciascuno dei seguenti indici a scala annuale:
+            <ul>
+              <li>R99PTOT ≥ 33%,</li>
+              <li>W99P ≥ 3% (W99P è la percentuale di giorni con W > 99° percentile di W in REF)</li>
+              <li>CDD ≥ 30 day,</li>
+              <li>HWDI ≥ 5 N.</li>
+            </ul>
+            MUHZ può assumere valori da 0 (nessuna minaccia) a 4 (tutte le minacce).
+          </li>
+          <li><strong>WSL95 </strong> (<em>Wet Snow Load 95</em>): 95° percentile del carico di manicotto di neve umida
+            sui cavi di alta tensione [kg/m], calcolato mediante il modello di accrescimento CLIWAC
+            (Wet snow Accretion model specifically modified for CLImatic purposes; Faggian et al., 2024).</li>
+        </ul>
+      </div>
+      <div class="col-4">
+        <div>
+          <img style="width: 100%; max-width: 500px;" alt="termometro" src="assets/img/prec_estreme.png">
+        </div>
+      </div>
+    </div>
+
+    <div class="row col-12" style="text-align: justify">
+      <h2>Impatti degli estremi climatici sul sistema energetico</h2>
+      <h2>DRO</h2>
+      <p>Precipitazioni scarse, insieme a temperature elevate, rendono critiche le condizioni di raffreddamento delle
+        centrali
+        termoelettriche (e nucleari) localizzate lungo i fiumi. Infatti, possono creare condizioni in cui è necessario
+        imporre
+        un funzionamento parziale delle centrali termoelettriche o, addirittura, un loro spegnimento per rispettare i
+        vincoli
+        di legge che regolamentano il prelievo d’acqua per garantire il flusso minimo vitale.
+      </p>
+      <p>L'inaridimento del suolo causa un innalzamento delle temperature di esercizio delle linee interrate e un
+        incremento
+        della resistività termica del terreno, favorendo così episodi di sovratensione sulle linee stesse, con un
+        generale maggior rischio di guasti.
+      </p>
+      <p>I periodi di prolungata siccità favoriscono l’innesco e la propagazione degli incendi, che possono coinvolgere
+        anche le infrastrutture energetiche.
+        Inoltre, aumentano la probabilità di scarica superficiale sugli isolatori, perché determinano un aumento del
+        deposito di inquinanti, per il mancato
+        dilavamento delle polveri in sospensione in atmosfera.
+      </p>
+      <h2>STO</h2>
+      <p>Tempo molto perturbato, con piogge estreme e venti forti, aumenta il rischio di effetti a cascata con danni
+        ingenti sulle infrastrutture.
+        Infatti, gli smottamenti del terreno, le inondazioni, i venti forti sono fenomeni che possono causare guasti
+        delle linee elettriche: pali
+        o tralicci possono essere danneggiati se sottoposti a sovraccarichi meccanici per accumulo di detriti trascinati
+        dall'acqua o sollevati
+        dal vento; l'erosione delle sponde di fiumi e torrenti, a seguito di piene improvvise, può provocare il collasso
+        dei sostegni di
+        attraversamento. Forti raffiche di vento possono causare cedimenti strutturali nel caso di intensità superiori a
+        quelle di progetto della
+        linea, ma anche sradicare alberi la cui stabilità sul terreno è stata compromessa dalle abbondanti piogge. Si
+        tratta di vulnerabilità
+        localizzate ma in crescita e, per questo, oggetto di rilievo per la governance del sistema.</p>
+      <h2>MUHZ</h2>
+      <p>L'indice MUHZ definisce una pluralità di minacce, non necessariamente simultanee, alle quali il sistema
+        energetico è
+        particolarmente vulnerabile,
+        ossia precipitazioni e venti estremi, periodi siccitosi e ondate di calore. Per ciascuna minaccia, la soglia di
+        pericolo è stata identificata
+        tramite un’analisi di sensitività a partire dai valori degli indici riscontrati nel periodo storico: CDD = 30
+        days è un valore medio, tipico
+        nella stagione estiva, che caratterizza condizioni di scarsità idrica e quelle favorevoli agli incendi; R99PTOT
+        = 33% identifica le aree
+        con precipitazioni estreme di forte impatto già a breve termine; HWDI = 5 N corrisponde al numero di ondate di
+        calore che possono causare
+        stress alla rete elettrica e locali black-out; W99P = 3% è rappresentativo di una condizione leggermente più
+        critica rispetto allo storico,
+        considerando che il regime anemologico sarà caratterizzato da lievi variazioni.</p>
+      <h2>WSL95</h2>
+      <p>Nevicate umide possono dare origine alla formazione sulle linee elettriche aeree di manicotti di neve. La loro
+        presenza è una minaccia per
+        la sicurezza della trasmissione-distribuzione dell’energia elettrica, perché il loro peso deforma i conduttori
+        fino a originare gusti e
+        addirittura rotture dell’infrastrutture, se supera i limiti di tensione costruttivi delle linee.</p>
+      <p><strong>Bibliografia</strong></p>
+      <ul style="list-style-type: none; line-height:140%">
+        <small>
+          <li>Faggian P., Trevisiol A. (2024). Climate Extreme Scenarios affecting the Italian Energy System with a
+            Multi-Hazard Approach. Bull. of
+            Atmos. Sci.& Technol. vol. 5, 4. <a
+              href="https://doi.org/10.1007/s42865-024-00067-w">https://doi.org/10.1007/s42865-024-00067-w</a>
+          </li>
+          <li>Faggian P., Trevisiol A., Decimi G. (2024). “Future projections of wet snow frequency and wet snow load on
+            overhead high voltage
+            conductors over Italy”, Cold Regions Science and Technology, vol. 217, 103980. <a
+              href="https://doi.org/10.1016/j.coldregions.2023.103980">https://doi.org/10.1016/j.coldregions.2023.103980</a>
+          </li>
+        </small>
+      </ul>
+    </div>
+  </div>
+
+
+  <ng-template #linguaInglese>
+    <!-- <p>ENGLISH</p> -->
+    <div class="header">
+      <h1>Variations of Climate extremes - RSE Indices</h1>
+      <h2>Resilient and Sustainable Energy system Indices</h2>
+    </div>
+
+    <div class="row">
+      <div class="col-8" style="text-align: justify">
+        <p>To enable an analysis of particularly critical climatic conditions for the National Energy System, three
+          RSE multi-hazard indices were defined (Faggian and Trevisiol, 2024):</p>
+        <ul>
+          <li><strong>DRO</strong> (<em>Droughts</em>): number of days per year or season with Tx > 25°C (SU) e
+            R<sub>5rm</sub>
+            < 0.5 mm/d, where R<sub>5rm</sub> is the 5-day running mean of R
+          </li>
+          <li><strong>STO</strong> (<em>Storms</em>): number of days per year with W > W75 and R<sub>3rm</sub>>
+            RR99<sub>3rm</sub>, W75 = 75th
+            percentile in REF, RR99<sub>3rm</sub> is the 99th percentile of R<sub>3rm</sub>, i.e. 3-day running mean of
+            R in REF</li>
+          <li><strong>MUHZ</strong> (<em>Multi-hazards</em>): number of occurrences of the following hazards per year:
+            <ul>
+              <li>R99PTOT ≥ 33%,</li>
+              <li>W99P ≥ 3% (W99P is the annual percentage of days with W > 99th percentile of W in REF)</li>
+              <li>CDD ≥ 30 day,</li>
+              <li>HWDI ≥ 5 N.</li>
+            </ul>
+            MUHZ can take values from 0 (no threat) to 4 (all threats).
+          </li>
+          <li><strong>WSL95</strong> (<em>Wet Snow Load 95</em>): 95<sup>th</sup> percentile of the wet snow sleeve load
+            on high voltage
+            cables [kg/m], calculated using the CLIWAC growth model (Wet snow Accretion model specifically modified for
+            CLImatic
+            purposes; Faggian et al., 2024).</li>
+        </ul>
+      </div>
+      <div class="col-4">
+        <div>
+          <img style="width: 100%; max-width: 500px;" alt="termometro" src="assets/img/prec_estreme.png">
+        </div>
+      </div>
+    </div>
+
+    <div class="row col-12" style="text-align: justify">
+      <h2>Impacts of climate extremes on the energy system</h2>
+      <h2>DRO</h2>
+      <p>Low rainfall, together with high temperatures, make the cooling conditions of thermal (and nuclear) power
+        plants
+        located along rivers critical. In fact, they can create conditions in which it is necessary to impose partial
+        operation of thermal power plants or even shut them down in order to comply with legal constraints regulating
+        water
+        withdrawal to ensure the minimum vital flow.
+      </p>
+      <p>The drying up of the soil causes a rise in the operating temperatures of underground lines and an increase in
+        the
+        thermal resistivity of the ground, thus favoring episodes of overvoltage on the lines themselves, with a
+        general
+        increased risk of breakdowns.
+      </p>
+      <p>Periods of prolonged drought promote the ignition and propagation of fires, which can also involve energy
+        infrastructure. In addition, they increase the likelihood of surface discharge on insulators, because they lead
+        to an
+        increase in the deposition of pollutants, due to the lack of leaching of dust suspended in the atmosphere.
+      </p>
+      <h2>STO</h2>
+      <p>Very disruptive weather, with extreme rainfall and strong winds, increases the risk of cascading effects with
+        extensive damage to infrastructure. In fact, landslides, flooding and strong winds are phenomena that can cause
+        failures of power lines: poles or pylons can be damaged if subjected to mechanical overloading due to the
+        accumulation
+        of debris dragged by the water or lifted by the wind; erosion of river and stream banks, following sudden
+        floods, can
+        cause the collapse of crossing supports. Strong gusts of wind can cause structural failure in the case of
+        intensities
+        exceeding the design intensity of the line, but also uproot trees whose stability on the ground has been
+        compromised
+        by heavy rainfall. These are localized but growing vulnerabilities and, for this reason, an important subject
+        for
+        system governance.</p>
+      <h2>MUHZ</h2>
+      <p>MUHZ index defines a plurality of threats, not necessarily simultaneous, to which the energy system is
+        particularly
+        vulnerable, i.e. extreme rainfall and winds, periods of drought and heat waves. For each threat, the danger
+        threshold
+        was identified through a sensitivity analysis from the index values found in the historical period: CDD = 30
+        days is
+        an average value, typical of the summer season, which characterizes conditions of water scarcity and those
+        favorable
+        to fires; R99PTOT = 33% identifies areas with extreme rainfall with a strong impact already in the short term;
+        HWDI =
+        5 N corresponds to the number of heat waves that can cause stress to the power grid and local blackouts; W99P =
+        3% is
+        representative of a slightly more critical condition compared to the historical period, considering that the
+        anemological regime will be characterized by slight variations.</p>
+      <h2>WSL95</h2>
+      <p>Wet snowfalls can give rise to the formation of snow sleeves on overhead power lines. Their presence is a
+        threat to
+        the safety of electricity transmission-distribution, because their weight deforms conductors to the point of
+        causing
+        distortions and even ruptures in the infrastructure if the constructive voltage limits of the lines are
+        exceeded.</p>
+      <p><strong>Bibliografia</strong></p>
+      <ul style="list-style-type: none; line-height:140%">
+        <small>
+          <li>Faggian P., Trevisiol A. (2024). Climate Extreme Scenarios affecting the Italian Energy System with a
+            Multi-Hazard Approach. Bull. of
+            Atmos. Sci.& Technol. vol. 5, 4. <a
+              href="https://doi.org/10.1007/s42865-024-00067-w">https://doi.org/10.1007/s42865-024-00067-w</a>
+          </li>
+          <li>Faggian P., Trevisiol A., Decimi G. (2024). “Future projections of wet snow frequency and wet snow load on
+            overhead high voltage
+            conductors over Italy”, Cold Regions Science and Technology, vol. 217, 103980. <a
+              href="https://doi.org/10.1016/j.coldregions.2023.103980">https://doi.org/10.1016/j.coldregions.2023.103980</a>
+          </li>
+        </small>
+      </ul>
+    </div>
+  </ng-template>
+</div>

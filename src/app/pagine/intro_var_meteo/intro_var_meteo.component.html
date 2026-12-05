@@ -1,0 +1,166 @@
+<div class="container">
+  <div *ngIf="linguaItaliano; else linguaInglese">
+    <!-- <p>ITALIANO</p> -->
+    <div class="header">
+      <h1>Variazioni climatiche delle variabili meteorologiche</h1>
+    </div>
+
+    <div class="row">
+      <div class="col-8" style="text-align: justify">
+        <p>Le variazioni delle condizioni climatiche, come l’innalzamento delle temperature
+          oppure le variazioni del regime pluviometrico, possono causare impatti non trascurabili
+          sui diversi settori, in particolare sul sistema energetico.</p>
+        <p>Le mappe climatiche a scala annuale e/o stagionale sull’Italia sono relative alle
+          seguenti variabili giornaliere:</p>
+        <ul>
+          <li><strong>T</strong> temperatura media superficiale dell'aria [°C] *</li>
+          <li><strong>Tn</strong> temperatura minima superficiale dell'aria [°C] *</li>
+          <li><strong>Tx</strong> temperatura massima superficiale dell'aria [°C] *</li>
+          <li><strong>R</strong> precipitazione totale [mm/d]</li>
+          <li><strong>W</strong> intensità del vento medio [m/s]</li>
+          <li><strong>Wx</strong> intensità del vento massimo [m/s]</li>
+        </ul>
+        <p>* Le proiezioni relative alle temperature medie, minime e massime sono ottenute
+          dai dati di temperatura dei modelli, dopo aver rimosso gli errori sistematici, rispetto alla rianalisi MERIDA,
+          applicando la tecnica “quantile mapping” (Sachindra et al. 2013).</p>
+      </div>
+      <div class="col-4">
+        <div>
+          <img style="width: 100%; max-width: 500px;" alt="termometro" src="assets/img/termometro2.png">
+        </div>
+      </div>
+    </div>
+
+    <div class="row col-12" style="text-align: justify">
+      <h2>Impatti delle variabili meteorologiche sul sistema energetico</h2>
+      <h2>Temperature</h2>
+      <p>Temperature elevate rappresentano un fattore di rischio per la gestione quotidiana dell’energia poiché causano
+        una diminuzione dell’efficienza nel processo di raffreddamento delle centrali di generazione elettrica, riducono
+        l’efficienza del trasporto dell’energia elettrica nella rete di trasmissione e distribuzione. Inoltre,
+        favoriscono
+        le condizioni di inaridimento del suolo con conseguenti rischi di rottura dei cavi interrati. I maggiori fattori
+        di rischio per la produzione e l'offerta di energia si presentano nella stagione estiva, in concomitanza con
+        situazioni di picco di consumi elettrici per la refrigerazione degli ambienti.
+      </p>
+      <p>L’innalzamento termico invernale sulle regioni alpine compromette la conservazione dei ghiacciai, da cui
+        dipende in modo significativo la disponibilità della risorsa idrica a causa dell’anticipo dello scioglimento
+        della neve, nonché pregiudica la consistenza del permafrost, il cui degrado comporta rischi di dissesto
+        geologico per le infrastrutture site nelle aree interessate.
+      </p>
+      <h2>Precipitazioni</h2>
+      <p>Le variazioni del regime pluviometrico impattano sulla disponibilità delle risorse idriche: un periodo di
+        precipitazioni scarse o assenti può evidentemente limitare fortemente la producibilità idroelettrica. Inoltre,
+        precipitazioni scarse, insieme a temperature elevate, rendono critiche le condizioni di raffreddamento delle
+        centrali termoelettriche (e nucleari) localizzate lungo i fiumi, al punto che possono crearsi condizioni tali
+        per cui è necessario imporre un funzionamento parziale delle centrali o, addirittura, un loro spegnimento per
+        rispettare i vincoli di legge che regolamentano il prelievo d’acqua per garantire il flusso minimo vitale.
+      </p>
+      <h2>Intensità del vento</h2>
+      <p>Le variazioni del regime anemologico impattano direttamente sulla produzione eolica: la causa di mancata
+        produzione deriva sia da periodi di calma di vento cha da episodi di vento forte. In quest’ultimo caso,
+        gli aerogeneratori vengono spenti per evitare danni diretti sulle pale. Venti particolarmente forti, per
+        esempio in occasione di trombe d’aria, possono provocare alle infrastrutture danni diretti e indiretti,
+        quando materiali come rami, tetti di capannoni, piante sradicate colpiscono le infrastrutture elettriche.
+        Inoltre, venti forti possono favorire la propagazione di incendi boschivi.
+      </p>
+      <p><strong>Bibliografia</strong></p>
+      <ul style="list-style-type: none; line-height:140%">
+        <small>
+          <li>Sachindra D, Huang F, Barton A, Perera B (2013) Statistical downscaling of general circulation model
+            outputs
+            to precipitation—part 2: bias-correction and future projections. Int. J. Climatol., 34, 3282–3303.</li>
+        </small>
+      </ul>
+    </div>
+  </div>
+
+
+  <ng-template #linguaInglese>
+    <!-- <p>ENGLISH</p> -->
+    <div class="header">
+      <h1>Climatic Changes of weather variables</h1>
+    </div>
+
+    <div class="row">
+      <div class="col-8" style="text-align: justify">
+        <p>Climate changes, such as rising temperatures or variations in rainfall patterns, can cause non-negligible
+          impacts on
+          different sectors, in particular the energy system.</p>
+        <p>The climate maps on an annual and/or seasonal scale over Italy are related to the following daily variables:
+        </p>
+        <ul>
+          <li><strong>T</strong> mean air surface temperature [°C] *</li>
+          <li><strong>Tn</strong> minimum air surface temperature [°C] *</li>
+          <li><strong>Tx</strong> maximum air surface temperature [°C] *</li>
+          <li><strong>R</strong> total precipitation [mm/d]</li>
+          <li><strong>W</strong> average wind intensity [m/s]</li>
+          <li><strong>Wx</strong> maximum wind intensity [m/s]</li>
+        </ul>
+        <p>* Projections for mean, minimum and maximum temperatures were obtained from the raw temperature of the models
+          from
+          which systematic error was removed with respect to the MERIDA data by applying the ‘quantile mapping’
+          technique
+          (Sachindra et al. 2013).</p>
+      </div>
+      <div class="col-4">
+        <div>
+          <img style="width: 100%; max-width: 500px;" alt="termometro" src="assets/img/termometro2.png">
+        </div>
+      </div>
+    </div>
+
+    <div class="row col-12" style="text-align: justify">
+      <h2>Impacts of weather variables on the energy system</h2>
+      <h2>Temperatures</h2>
+      <p>High temperatures are a risk factor for day-to-day energy management as they cause a decrease in efficiency in
+        the
+        cooling process of power generation plants, reduce the efficiency of electricity transport in the transmission
+        and
+        distribution network. In addition, they promote soil drying conditions with consequent risks of rupture of
+        underground
+        cables. The greatest risk factors for energy production and supply occur in the summer season, coinciding with
+        situations of peak electricity consumption for space cooling.
+      </p>
+      <p>The winter temperature rise over the Alpine regions compromises the preservation of glaciers, on which the
+        availability of the water resource depends significantly due to the anticipation of snowmelt, as well as
+        jeopardizes
+        the consistency of permafrost, the degradation of which entails risks of geological disruption for the
+        infrastructure
+        located in the affected areas
+      </p>
+      <h2>Precipitations</h2>
+      <p>Variations in rainfall patterns impact the availability of water resources: a period of little or no rainfall
+        can
+        obviously severely limit hydropower producibility. In addition, low rainfall, together with high temperatures,
+        make
+        the cooling conditions of thermoelectric (and nuclear) power plants located along rivers critical, to the point
+        that
+        conditions may arise such that it is necessary to impose partial operation of power plants or, even, to shut
+        them down
+        in order to comply with legal constraints regulating water withdrawal to ensure minimum vital flow.
+      </p>
+      <p>In contrast, heavy rainfall causes damage to electrical infrastructure. In particular, it can cause flooding of
+        electrical substations and result in erosion at the base of artifacts and solid transport against them. Extreme
+        rainfall can also increase the likelihood of the discharge phenomena of insulators installed on electric
+        transmission-distribution pylons.</p>
+      <h2>Wind intensities</h2>
+      <p>Variations in the anemological regime directly impact wind production: the cause of non-production comes from
+        both
+        periods of calm wind and episodes of high wind. In the latter case, wind turbines are shut down to avoid direct
+        damage
+        to the blades. Particularly strong winds, for example during tornadoes, can cause direct and indirect damage to
+        infrastructure, when materials such as branches, shed roofs, and uprooted plants hit electrical infrastructure.
+        In
+        addition, strong winds can promote the spread of forest fires.
+      </p>
+      <p><strong>Bibliography</strong></p>
+      <ul style="list-style-type: none; line-height:140%">
+        <small>
+          <li>Sachindra D, Huang F, Barton A, Perera B (2013) Statistical downscaling of general circulation model
+            outputs
+            to precipitation—part 2: bias-correction and future projections. Int. J. Climatol., 34, 3282–3303.</li>
+        </small>
+      </ul>
+    </div>
+  </ng-template>
+</div>

@@ -1,0 +1,72 @@
+<!-- <div> -->
+<mat-tab-group mat-stretch-tabs="false" mat-align-tabs="start">
+  <!-- <mat-tab label="{{'TOPMENU.Estremi Climatici' | translate}}"> -->
+  <mat-tab label="Indici ETCCDI">
+    <ng-template mat-tab-label>
+      <label matTooltip="Overview"><strong>old {{'TOPMENU.Indici ETCCDI' | translate}}</strong></label>
+    </ng-template>
+    <intro-ind-etccdi></intro-ind-etccdi>
+  </mat-tab>
+  <mat-tab label="SU">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Summer Days' | translate}}"><strong>SU</strong></label>
+    </ng-template>
+    <gl-su></gl-su>
+  </mat-tab>
+  <mat-tab label="TR">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Tropical Nights' | translate}}"><strong>TR</strong></label>
+    </ng-template>
+    <gl-tr></gl-tr>
+  </mat-tab>
+  <mat-tab label="FD">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Frost Days' | translate}}"><strong>FD</strong></label>
+    </ng-template>
+    <gl-fd></gl-fd>
+  </mat-tab>
+  <mat-tab label="CDD">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Consecutive Dry Days' | translate}}"><strong>CDD</strong></label>
+    </ng-template>
+    <gl-cdd></gl-cdd>
+  </mat-tab>
+  <mat-tab label="CFD">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Consecutive Frost Days' | translate}}"><strong>CFD</strong></label>
+    </ng-template>
+    <gl-cfd></gl-cfd>
+  </mat-tab>
+  <mat-tab label="CSU">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Consecutive Summer Days' | translate}}"><strong>CSU</strong></label>
+    </ng-template>
+    <gl-csu></gl-csu>
+  </mat-tab> 
+  <mat-tab label="HWDI">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.HWDI' | translate}}"><strong>HWDI</strong></label>
+    </ng-template>
+    <gl-hwdi></gl-hwdi>
+  </mat-tab>
+  <mat-tab label="HWFI">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.HWFI' | translate}}"><strong>HWFI</strong></label>
+    </ng-template>
+    <gl-hwfi></gl-hwfi>
+  </mat-tab>
+  <mat-tab label="R99P">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.R99P' | translate}} [% days]"><strong>R99P</strong></label>
+    </ng-template>
+    <gl-r99p></gl-r99p>
+  </mat-tab>
+  <mat-tab label="R99PTOT">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.R99PTOT' | translate}} [% amount]"><strong>R99PTOT</strong></label>
+    </ng-template>
+    <gl-r99ptot></gl-r99ptot>
+  </mat-tab> 
+
+</mat-tab-group>
+

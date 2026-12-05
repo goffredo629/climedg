@@ -1,0 +1,129 @@
+<mat-tab-group mat-stretch-tabs="false" mat-align-tabs="start">
+  <mat-tab label="Variabili Meteo">
+    <ng-template mat-tab-label>
+      <label matTooltip="Overview"><strong>{{'TOPMENU.Variabili Meteo' | translate}}</strong></label>
+    </ng-template>
+    <intro-var-meteo></intro-var-meteo>
+  </mat-tab>
+  
+  <mat-tab label="T">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Mean temperature' | translate}}"><strong>T</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'tasAdj'" [lblvariabile]="'T'" [variabileObs]="'tas'" 
+        [grandezza]="'GRANDEZZE.Mean temperature'" [qry_variabile]="'tasadj'" 
+        [unita_di_misura]="'°C'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <mat-tab label="Tn">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Minimum temperature' | translate}}"><strong>Tn</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'tasminAdj'" [lblvariabile]="'Tn'" [variabileObs]="'tasmin'" 
+        [grandezza]="'GRANDEZZE.Minimum temperature'" [qry_variabile]="'tasminadj'" 
+        [unita_di_misura]="'°C'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <mat-tab label="Tx">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Maximum temperature' | translate}}"><strong>Tx</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'tasmaxAdj'" [lblvariabile]="'Tx'" [variabileObs]="'tasmax'" 
+        [grandezza]="'GRANDEZZE.Maximum temperature'" [qry_variabile]="'tasmaxadj'" 
+        [unita_di_misura]="'°C'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <mat-tab label="R">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Total Precipitation' | translate}}"><strong>R</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'pr'" [lblvariabile]="'R'" [variabileObs]="'pr'" 
+        [grandezza]="'GRANDEZZE.Total Precipitation'" [qry_variabile]="'pr'" 
+        [unita_di_misura]="'mm/d'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <mat-tab label="W">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Wind Intensity' | translate}}"><strong>W</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'wind'" [lblvariabile]="'W'" [variabileObs]="'wind'" 
+        [grandezza]="'GRANDEZZE.Wind Intensity'" [qry_variabile]="'wind'" 
+        [unita_di_misura]="'m/s'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <mat-tab label="Wx">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Windmax' | translate}}"><strong>Wx</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'windmax'" [lblvariabile]="'Wx'" [variabileObs]="'windmax'" 
+        [grandezza]="'GRANDEZZE.Windmax'" [qry_variabile]="'windmax'" 
+        [unita_di_misura]="'m/s'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <!-- <mat-tab label="T">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Mean temperature' | translate}}"><strong>T</strong></label>
+    </ng-template>
+    <gl-scheda-old [grandezza]="'GRANDEZZE.Mean temperature'" [variabile]="'tasAdj'" [lblvariabile]="'T'" 
+               [variabileObs]="'tas'" [qry_variabile]="'tasadj'" [unita_di_misura]="'°C'" [indStagione]= "'1'">
+    </gl-scheda-old>
+  </mat-tab>
+
+  <mat-tab label="Tn">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Minimum temperature' | translate}}"><strong>Tn</strong></label>
+    </ng-template>
+    <gl-scheda-old [grandezza]="'GRANDEZZE.Minimum temperature'" [variabile]="'tasminAdj'" [lblvariabile]="'Tn'" 
+               [variabileObs]="'tasmin'" [qry_variabile]="'tasminadj'" [unita_di_misura]="'°C'" [indStagione]= "'1'">
+    </gl-scheda-old>
+  </mat-tab>
+
+  <mat-tab label="Tx">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Maximum temperature' | translate}}"><strong>Tx</strong></label>
+    </ng-template>
+    <gl-scheda-old [grandezza]="'GRANDEZZE.Maximum temperature'" [variabile]="'tasmaxAdj'" [lblvariabile]="'Tx'" 
+               [variabileObs]="'tasmax'" [qry_variabile]="'tasmaxadj'" [unita_di_misura]="'°C'" [indStagione]= "'1'">
+    </gl-scheda-old>
+  </mat-tab>
+
+  <mat-tab label="R">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Total Precipitation' | translate}}"><strong>R</strong></label>
+    </ng-template>
+    <gl-scheda-old [grandezza]="'GRANDEZZE.Total Precipitation'" [variabile]="'pr'" [lblvariabile]="'R'" 
+               [qry_variabile]="'pr'" [unita_di_misura]="'mm/d'" [indStagione]= "'1'">
+    </gl-scheda-old>
+  </mat-tab>
+
+  <mat-tab label="W">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Wind Intensity' | translate}}"><strong>W</strong></label>
+    </ng-template>
+    <gl-scheda-old [grandezza]="'GRANDEZZE.Wind Intensity'" [variabile]="'wind'" [lblvariabile]="'W'" 
+               [qry_variabile]="'wind'" [unita_di_misura]="'m/s'" [indStagione]= "'1'">
+    </gl-scheda-old>
+  </mat-tab>
+
+  <mat-tab label="Wx">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Windmax' | translate}}"><strong>Wx</strong></label>
+    </ng-template>
+    <gl-scheda-old [grandezza]="'GRANDEZZE.Windmax'" [variabile]="'windmax'" [lblvariabile]="'Wx'" 
+               [qry_variabile]="'windmax'" [unita_di_misura]="'m/s'" [indStagione]= "'1'">
+    </gl-scheda-old>
+  </mat-tab> -->
+
+</mat-tab-group>

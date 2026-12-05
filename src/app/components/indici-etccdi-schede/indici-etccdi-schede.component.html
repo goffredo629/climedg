@@ -1,0 +1,212 @@
+<!-- <div> -->
+<mat-tab-group mat-stretch-tabs="false" mat-align-tabs="start">
+  <!-- <mat-tab label="{{'TOPMENU.Estremi Climatici' | translate}}"> -->
+  <mat-tab label="Indici ETCCDI">
+    <ng-template mat-tab-label>
+      <label matTooltip="Overview"><strong>{{'TOPMENU.Indici ETCCDI' | translate}}</strong></label>
+    </ng-template>
+    <intro-ind-etccdi></intro-ind-etccdi>
+  </mat-tab>
+
+  <mat-tab label="SU">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Summer Days' | translate}}"><strong>SU</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'SU'" [lblvariabile]="'SU'" 
+        [grandezza]="'GRANDEZZE.Summer Days'" [qry_variabile]="'su'" 
+        [unita_di_misura]="'day'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+  
+  <mat-tab label="TR">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Tropical Nights' | translate}}"><strong>TR</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'TR'" [lblvariabile]="'TR'" 
+        [grandezza]="'GRANDEZZE.Tropical Nights'" [qry_variabile]="'tr'" 
+        [unita_di_misura]="'day'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <mat-tab label="FD">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Frost Days' | translate}}"><strong>FD</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'FD'" [lblvariabile]="'FD'" 
+        [grandezza]="'GRANDEZZE.Frost Days'" [qry_variabile]="'fd'" 
+        [unita_di_misura]="'day'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <mat-tab label="CDD">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Consecutive Dry Days' | translate}}"><strong>CDD</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'CDD'" [lblvariabile]="'CDD'" 
+        [grandezza]="'GRANDEZZE.Consecutive Dry Days'" [qry_variabile]="'cdd'" 
+        [unita_di_misura]="'day'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <mat-tab label="CFD">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Consecutive Frost Days' | translate}}"><strong>CFD</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'CFD'" [lblvariabile]="'CFD'" 
+        [grandezza]="'GRANDEZZE.Consecutive Frost Days'" [qry_variabile]="'cfd'" 
+        [unita_di_misura]="'day'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <mat-tab label="CSU">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Consecutive Summer Days' | translate}}"><strong>CSU</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'CSU'" [lblvariabile]="'CSU'" 
+        [grandezza]="'GRANDEZZE.Consecutive Summer Days'" [qry_variabile]="'csu'" 
+        [unita_di_misura]="'day'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <mat-tab label="HWDI">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Heat Wave Duration Index' | translate}}"><strong>HWDI</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'HWDI'" [lblvariabile]="'HWDI'" 
+        [grandezza]="'GRANDEZZE.HWDI'" [qry_variabile]="'hwdi'" 
+        [cinqueStagioni]="false" 
+        [unita_di_misura]="'day'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <mat-tab label="HWFI">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Heat Wave Frequency Index' | translate}}"><strong>HWFI</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'HWFI'" [lblvariabile]="'HWFI'" 
+        [grandezza]="'GRANDEZZE.HWFI'" [qry_variabile]="'hwfi'" 
+        [cinqueStagioni]="false" 
+        [unita_di_misura]="'day'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <mat-tab label="R99P">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.R99P' | translate}} [% days]"><strong>R99P</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'R99P'" [lblvariabile]="'R99P'" [variabileObs]="'RR99'"
+        [grandezza]="'GRANDEZZE.R99P'" [qry_variabile]="'r99p'" 
+        [cinqueStagioni]="false" [soloProiezioni]="true"
+        [unita_di_misura]="'% days'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+  <mat-tab label="R99PTOT">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.R99PTOT' | translate}} [% days]"><strong>R99PTOT</strong></label>
+    </ng-template>
+    <gl-scheda-new [variabile]="'R99PTOT'" [lblvariabile]="'R99PTOT'" [variabileObs]="'RR99'" 
+        [grandezza]="'GRANDEZZE.R99PTOT'" [qry_variabile]="'r99ptot'" 
+        [cinqueStagioni]="false" [soloProiezioni]="true"
+        [unita_di_misura]="'% amount'" [indStagione]= "'1'"
+        [indPeriObs]="'1'" [indPeriFut]="'1'" [indTipoRepsModFut]="'1'">
+    </gl-scheda-new>
+  </mat-tab>
+
+
+  <!-- <mat-tab label="SU">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Summer Days' | translate}}"><strong>SU</strong></label>
+    </ng-template>
+    <gl-scheda-old [grandezza]="'GRANDEZZE.Summer Days'" [variabile]="'SU'" [lblvariabile]="'SU'" 
+               [qry_variabile]="'su'" [unita_di_misura]="'day'" [indStagione]= "'1'">
+    </gl-scheda-old>
+  </mat-tab> -->
+
+  <!-- <mat-tab label="TR">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Tropical Nights' | translate}}"><strong>TR</strong></label>
+    </ng-template>
+    <gl-scheda-old [grandezza]="'GRANDEZZE.Tropical Nights'" [variabile]="'TR'" [lblvariabile]="'TR'" 
+               [qry_variabile]="'tr'" [unita_di_misura]="'day'" [indStagione]= "'1'">
+    </gl-scheda-old>
+  </mat-tab> -->
+
+  <!-- <mat-tab label="FD">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Frost Days' | translate}}"><strong>FD</strong></label>
+    </ng-template>
+    <gl-scheda-old [grandezza]="'GRANDEZZE.Frost Days'" [variabile]="'FD'" [lblvariabile]="'FD'" 
+               [qry_variabile]="'fd'" [unita_di_misura]="'day'" [indStagione]= "'3'">
+    </gl-scheda-old>
+  </mat-tab> -->
+
+  <!-- <mat-tab label="CDD">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Consecutive Dry Days' | translate}}"><strong>CDD</strong></label>
+    </ng-template>
+    <gl-scheda-old [grandezza]="'GRANDEZZE.Consecutive Dry Days'" [variabile]="'CDD'" [lblvariabile]="'CDD'" 
+               [qry_variabile]="'cdd'" [unita_di_misura]="'day'" [indStagione]= "'1'">
+    </gl-scheda-old>
+  </mat-tab> -->
+
+  <!-- <mat-tab label="CFD">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Consecutive Frost Days' | translate}}"><strong>CFD</strong></label>
+    </ng-template>
+    <gl-scheda-old [grandezza]="'GRANDEZZE.Consecutive Frost Days'" [variabile]="'CFD'" [lblvariabile]="'CFD'" 
+               [qry_variabile]="'cfd'" [unita_di_misura]="'day'" [indStagione]= "'1'">
+    </gl-scheda-old>
+  </mat-tab> -->
+
+  <!-- <mat-tab label="CSU">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.Consecutive Summer Days' | translate}}"><strong>CSU</strong></label>
+    </ng-template>
+    <gl-scheda-old [grandezza]="'GRANDEZZE.Consecutive Summer Days'" [variabile]="'CSU'" [lblvariabile]="'CSU'" 
+               [qry_variabile]="'csu'" [unita_di_misura]="'day'" [indStagione]= "'1'">
+    </gl-scheda-old>
+  </mat-tab> -->
+
+  <!-- <mat-tab label="HWDI">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.HWDI' | translate}}"><strong>HWDI</strong></label>
+    </ng-template>
+    <gl-scheda-old [cinqueStagioni]="false" [grandezza]="'GRANDEZZE.HWDI'" [variabile]="'HWDI'" [lblvariabile]="'HWDI'" 
+               [qry_variabile]="'hwdi'" [unita_di_misura]="'day'" [indStagione]= "'1'">
+    </gl-scheda-old>
+  </mat-tab> -->
+
+  <!-- <mat-tab label="HWFI">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.HWFI' | translate}}"><strong>HWFI</strong></label>
+    </ng-template>
+    <gl-scheda-old [cinqueStagioni]="false" [grandezza]="'GRANDEZZE.HWFI'" [variabile]="'HWFI'" [lblvariabile]="'HWFI'" 
+               [qry_variabile]="'hwfi'" [unita_di_misura]="'day'" [indStagione]= "'1'">
+    </gl-scheda-old>
+  </mat-tab> -->
+
+  <!-- <mat-tab label="R99P">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.R99P' | translate}} [% days]"><strong>R99P-nc</strong></label>
+    </ng-template>
+    <gl-r99p-nc></gl-r99p-nc>
+  </mat-tab> -->
+
+  <!-- <mat-tab label="R99PTOT">
+    <ng-template mat-tab-label>
+      <label matTooltip="{{'GRANDEZZE.R99PTOT' | translate}} [% amount]"><strong>R99PTOT-nc</strong></label>
+    </ng-template>
+    <gl-r99ptot-nc></gl-r99ptot-nc>
+  </mat-tab>
+</mat-tab-group> -->
+

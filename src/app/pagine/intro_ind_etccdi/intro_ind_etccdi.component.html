@@ -1,0 +1,180 @@
+<div class="container">
+  <div *ngIf="linguaItaliano; else linguaInglese">
+    <!-- <p>ITALIANO</p> -->
+    <div class="header">
+      <h1>Variazioni climatiche degli eventi estremi - Indici ETCCDI</h1>
+    </div>
+
+    <div class="row">
+      <div class="col-8" style="text-align: justify">
+        <p>Gli eventi meteorologici estremi, già oggigiorno causa di danni ingenti in diversi settori
+          (sociale, ambientale, economico, etc.), sono attesi in generale aumento coi cambiamenti climatici
+          e, pertanto, potranno mettere sempre più a rischio la sicurezza delle infrastrutture energetiche.</p>
+        <p>La frequenza e l’intensità degli estremi climatici possono essere descritte mediante specifici indici
+          definiti dall’<em>Expert Team on Climate Change Detection and Indices</em> (ETCCDI) del World Meteorological
+          Organization (WMO, 2009) e calcolati a partire dai valori delle temperature e delle precipitazioni.</p>
+        <p>In CLIMED è possibile visualizzare le mappe di alcuni indici WMO che descrivono condizioni di stress termico
+          e ondate di calore, scarsità idrica (siccità) e forti precipitazioni (alluvioni) (Faggian, 2021):</p>
+        <ul>
+          <li><strong>SU</strong> (<em>SUmmer days</em>): numero di giorni con Tx > 25°C</li>
+          <li><strong>TR</strong> (<em>TRopical night</em>): numero di giorni con Tn >20°C</li>
+          <li><strong>FD</strong> (<em>Frost Days</em>): numero di giorni con Tn < 0°C</li>
+          <li><strong>CDD</strong> (<em>Consecutive Dry Days</em>): massima durata del periodo con almeno 6 giorni
+            consecutivi senza pioggia (R< 0.5 mm/d)</li>
+          <li><strong>CFD</strong> (<em>Consecutive Frost Days</em>): massima durata del periodo di giorni consecutivi
+            con Tn < 0°C</li>
+          <li><strong>CSU</strong> (<em>Consecutive Summer Days</em>): massima durata del periodo di giorni consecutivi
+            con Tx > 25°C</li>
+          <li><strong>HWDI</strong> (<em>Heat Wave Duration Index</em>): numero totale di giorni all’anno con almeno 6
+            giorni consecutivi
+            con Tx > Tx<sub>5rm</sub> + 5°C , ove Tx<sub>5rm</sub> media mobile di 5 giorni di Tx</li>
+          <li><strong>HWFI</strong> (<em>Warm spell days Index</em>): numero di giorni in cui, per almeno 6 giorni
+            consecutivi, T > T90, dove T90 è il 90° percentile in REF.</li>
+          <li><strong>R99P</strong> (<em>Extremely wet days</em>): la percentuale di giorni di pioggia in un anno con R
+            > RR99, dove RR99 è il 99° percentile in REF.</li>
+          <li><strong>R99PTOT</strong> (<em>Precipitation percent due to R99P days</em>): rapporto tra la somma delle
+            precipitazioni nei giorni piovosi con RR > RR99
+            e la somma delle precipitazioni totali in un anno.</li>
+        </ul>
+      </div><sub></sub>
+      <div class="col-4">
+        <div>
+          <img style="width: 100%; max-width: 500px;" alt="termometro" src="assets/img/siccita.png">
+        </div>
+      </div>
+    </div>
+
+    <div class="row col-12" style="text-align: justify">
+      <h2>SU e TR</h2>
+      <p>SU e TR identificano, a scala annuale e stagionale, giornate con temperature diurne e notturne
+        molto elevate, con rischi per la salute, e condizioni critiche per la
+        produzione elettrica in concomitanza a maggior domanda per raffrescamento.
+      </p>
+      <h2>FD</h2>
+      <p>FD caratterizza, a scala annuale e stagionale, le giornate molto fredde, in cui possono verificarsi
+        precipitazioni a carattere nevoso.</p>
+      <h2>CDD</h2>
+      <p>CDD caratterizza la durata di periodi senza precipitazioni a scala annuale e stagionale.</p>
+      <h2>CFD e CSU</h2>
+      <p>CFD e CSU identificano la massima durata dei periodi di giorni consecutivi FD e SU rispettivamente a scala
+        annuale e stagionale.</p>
+      <h2>HWDI e HWFI</h2>
+      <p>HWDI e HWFI intercettano a scala annuale periodi di almeno 6 gg con temperature estremamente elevate, rispetto
+        a delle soglie di Tx o T a
+        seconda dell’indice, e, quindi, entrambi gli indici identificano episodi di ondate di calore. Data la sua
+        definizione, HWDI contraddistingue
+        condizioni più severe e, pertanto, meno frequenti.</p>
+      <h2>R99P e R99PTOT</h2>
+      <p>R99P e R99PTOT caratterizzano negli scenari futuri giornate di precipitazioni estreme rispettivamente in
+        frequenza e intensità, rispetto a
+        un valore di soglia pari al 99° percentile [mm/d] nel periodo storico. In particolare, R99PTOT stima la
+        percentuale di pioggia caduta durante
+        gli eventi estremi e, quindi, è un indice di rischio idrogeologico. </p>
+      <p><strong>Bibliografia</strong></p>
+      <ul style="list-style-type: none; line-height:140%">
+        <small>
+          <li>Faggian P (2021) Future precipitation scenarios over Italy. Water MDPI J 13:1–17. <a
+              href="https://doi.org/10.3390/w13101335">https://doi.org/10.3390/w13101335</a>
+          </li>
+          <li> WMO (World Meteorological Organisation) (2009), Guidelines on Analysis of extremes in a changing climate
+            in
+            support of informed decisions for adaptation, Climate Data and Monitoring WCDMP-No. 7.
+          </li>
+        </small>
+      </ul>
+    </div>
+  </div>
+
+
+  <ng-template #linguaInglese>
+    <!-- <p>ENGLISH</p> -->
+    <div class="header">
+      <h1>Climate extremes - ETCCDI Indices</h1>
+    </div>
+
+    <div class="row">
+      <div class="col-8" style="text-align: justify">
+        <p>Extreme weather events, which already cause significant damage in various sectors (social, environmental,
+          economic,
+          etc.), are expected to increase in general with climate change and, therefore, may increasingly put the
+          security of
+          energy infrastructure at risk.</p>
+        <p>The frequency and intensity of climate extremes can be described by specific indices defined by the
+          <em>Expert Team
+            on Climate Change Detection and Indices</em> (ETCCDI) of the World Meteorological Organization (WMO, 2009)
+          and
+          calculated from the values of temperatures and precipitations.
+        </p>
+        <p>In CLIMED, you can view maps of some WMO indices describing conditions of heat stress and heat waves, water
+          scarcity
+          (droughts) and heavy rainfall (floods) (Faggian, 2021):</p>
+        <ul>
+          <li><strong>SU</strong> (<em>SUmmer days</em>): number of days with Tx > 25°C</li>
+          <li><strong>TR</strong> (<em>TRopical night</em>): number of days with Tn >20°C</li>
+          <li><strong>FD</strong> (<em>Frost Days</em>): number of days with Tn < 0°C</li>
+          <li><strong>CDD</strong> (<em>Consecutive Dry Days</em>): maximum length per year of dry spell (period of at
+            least 6 consecutive days with R < 1 mm) </li>
+          <li><strong>CFD</strong> (<em>Consecutive Frost Days</em>): maximum length per year of consecutive days with
+            Tn < 0°C</li>
+          <li><strong>CSU</strong> (<em>Consecutive Summer Days</em>): maximum length per year of consecutive days with
+            Tx > 25°C</li>
+          <li><strong>HWDI</strong> (<em>Heat Wave Duration Index</em>): total number of days per year with at least 6
+            consecutive days
+            characterized by Tx > Tx<sub>5rm</sub> + 5°C, where Tx<sub>5rm</sub> is the 5-day running mean of Tx in REF
+          </li>
+          <li><strong>HWFI</strong> (<em>Warm spell days Index</em>): number of days where, in intervals of at least 6
+            consecutive days, T > T90, where T90 is the 90th percentile in REF.</li>
+          <li><strong>R99P</strong> (<em>Extremely wet days</em>): the percentage of wet days with RR > RR99, where RR99
+            is the 99th percentile of all wet days in REF.</li>
+          <li><strong>R99PTOT</strong> (<em>Precipitation percent due to R99P days</em>): percentage of annual
+            precipitation amount [%] due
+            to days with R > 99th percentile of R > 1 mm in the reference.</li>
+        </ul>
+      </div>
+      <div class="col-4">
+        <div>
+          <img style="width: 100%; max-width: 500px;" alt="termometro" src="assets/img/siccita.png">
+        </div>
+      </div>
+    </div>
+
+    <div class="row col-12" style="text-align: justify">
+      <h2>SU and TR</h2>
+      <p>SU and TR identify, on an annual and seasonal scale, days with very high daytime and nighttime temperatures
+        with
+        health risks and critical conditions for power generation in combination with increased cooling demand.
+      </p>
+      <h2>FD</h2>
+      <p>FD characterizes, on an annual and seasonal scale, very cold days when snowfall may occur.</p>
+      <h2>CDD</h2>
+      <p>CDD characterizes the length of dry periods on annual and seasonal scale.</p>
+      <h2>CFD e CSU</h2>
+      <p>CFD and CSU identify the maximum duration of FD and SU consecutive day periods on an annual and seasonal scale,
+        respectively.</p>
+      <h2>HWDI and HWFI</h2>
+      <p>HWDI and HWFI intercept year-scale periods of at least 6 days with extremely high temperatures, relative to the
+        Tx or
+        T thresholds depending on the index, and thus both indices identify heat wave episodes. Given its definition,
+        the HWDI
+        distinguishes more severe and, therefore, less frequent conditions.</p>
+      <h2>R99P and R99PTOT</h2>
+      <p>R99P and R99PTOT characterize extreme rainfall days in future scenarios in terms of frequency and intensity,
+        respectively, relative to a threshold value equal to the 99th percentile [mm/d] over the historical period.
+        Specifically, R99PTOT estimates the percentage of precipitation falling during extreme events and, therefore, is
+        a
+        hydrogeological risk index.</p>
+      <p><strong>Bibliografia</strong></p>
+      <ul style="list-style-type: none; line-height:140%">
+        <small>
+          <li>Faggian P (2021) Future precipitation scenarios over Italy. Water MDPI J 13:1–17. <a
+              href="https://doi.org/10.3390/w13101335">https://doi.org/10.3390/w13101335</a>
+          </li>
+          <li> WMO (World Meteorological Organisation) (2009), Guidelines on Analysis of extremes in a changing climate
+            in
+            support of informed decisions for adaptation, Climate Data and Monitoring WCDMP-No. 7.
+          </li>
+        </small>
+      </ul>
+    </div>
+  </ng-template>
+</div>

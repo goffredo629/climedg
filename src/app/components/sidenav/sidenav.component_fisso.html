@@ -1,0 +1,38 @@
+<!-- <mat-drawer-container class="example-container" hasBackdrop="true" > x sidebar a scomparsa-->
+<mat-drawer-container class="example-container">
+  <mat-drawer #drawer mode="side" opened="false">
+    <mat-toolbar>Menu</mat-toolbar>
+    <mat-nav-list>
+      <a mat-list-item routerLink="/home">CLIMED</a>
+      <a mat-list-item routerLink="/climed">INFO</a>
+      <a mat-list-item routerLink="/var_meteo_schede">{{'VARIABILI METEO' | translate}}</a>
+      <a mat-list-item routerLink="/indici_etccdi_schede">{{'INDICI ETCCDI' | translate}}</a>
+      <a mat-list-item routerLink="/indici_energetici_schede">{{'INDICI RSE' | translate}}</a>
+      <a mat-list-item routerLink="/var_meteo_old">old {{'SIDEMENU.VARIABILI METEO' | translate}}</a>
+      <a mat-list-item routerLink="/indici_etccdi_old">old {{'SIDEMENU.INDICI ETCCDI' | translate}}</a>
+      <a mat-list-item routerLink="/indici_energetici_old">old {{'SIDEMENU.INDICI RSE' | translate}}</a>
+    </mat-nav-list>
+  </mat-drawer>
+  <mat-drawer-content>
+
+    <mat-toolbar color="primary">
+      <button type="button" aria-label="Toggle sidenav" mat-icon-button (click)="drawer.toggle()">
+        <mat-icon aria-label="Side nav toggle icon">menu</mat-icon>
+      </button>
+      <span><strong>CLIMED - CLImate analysis over MEDiterranean Region with focus over Italy</strong></span>
+      <span class="example-spacer"></span>
+      <div style="float: right;">
+        <mat-form-field appearance="fill">
+          <mat-label>{{ 'choose_language' | translate }}</mat-label>
+          <mat-select (selectionChange)="selectLanguage($event)">
+            <mat-option value="it-IT"> {{ 'language.italian' | translate }} </mat-option>
+            <mat-option value="en-US"> {{ 'language.english' | translate }} </mat-option>
+          </mat-select>
+        </mat-form-field>
+      </div>
+    </mat-toolbar>
+
+    <router-outlet></router-outlet>
+
+  </mat-drawer-content>
+</mat-drawer-container>
